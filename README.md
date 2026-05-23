@@ -136,16 +136,6 @@ neet-jee-sql-analysis/
 
 ---
 
-## 📝 Resume Bullet Points
-
-> - Built **advanced SQL analytics pipeline** on 2,938 NEET/JEE exam records (2019–2024) across 4 related tables using CTEs, Window Functions, and PIVOT logic
-> - Implemented **score percentile engine** using PERCENT_RANK() and NTILE() partitioned by exam type and year, categorising 2,000 students into performance bands (Top 1%/5%/15%/30%)
-> - Tracked **year-over-year cutoff trends** using LAG() window function, revealing NEET General cutoff rose 33 marks (2019→2022) with declining pass rates from 7.22% to 3.41%
-> - Designed **category-wise seat allocation PIVOT** using CASE WHEN to analyse reservation quota distribution across General/OBC/SC/ST/EWS for 625 college admissions
-> - Ranked **50 coaching institutes** using RANK() and PARTITION BY to identify top performers by qualification rate and average AIR — revealed self-study students outperform ₹20K+/month coaching
-> - Built **Top-N per group query** using DENSE_RANK() PARTITION BY state and year to surface top 3 rankers across 15 states — a classic recruiter interview question
-
----
 
 ## 🛠️ Tools
 
@@ -160,8 +150,8 @@ neet-jee-sql-analysis/
 
 ## 👤 Author
 
-**[Your Name]** — Fresher Data Analyst  
-📧 your.email@gmail.com | 🔗 LinkedIn | 💻 GitHub
+**[MEHAK PANDEY]** — Data Analyst  
+📧 pandeymehak.217email@gmail.com 
 
 *Dataset is synthetically generated to simulate real NEET/JEE exam patterns based on publicly available cutoff data.*
 
