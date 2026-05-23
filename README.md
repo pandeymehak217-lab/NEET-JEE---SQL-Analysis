@@ -14,13 +14,13 @@
 **Business Context:**  
 India's edtech market is worth $10B+. Platforms like BYJU'S, Unacademy, and Vedantu
 need deep analytics on NEET/JEE performance to personalise learning, allocate resources,
-and drive student outcomes. This project delivers exactly that — a production-grade SQL
+and drive student outcomes. This project delivers exactly that  a production-grade SQL
 analytics pipeline on 6 years of national entrance exam data.
 
 **Why this impresses recruiters:**
 - 4 related tables with realistic relationships (not just one flat file)
 - 20+ advanced SQL queries covering every concept interviewers test
-- Real business context — every query answers a question a product team would actually ask
+- Real business context every query answers a question a product team would actually ask
 - Covers NEET, JEE Main, and JEE Advanced in one unified model
 
 ---
@@ -64,7 +64,7 @@ analytics pipeline on 6 years of national entrance exam data.
 
 ### 📉 Cutoff Trends
 - NEET cutoff for General category **rose by 30 marks** from 2019→2022 (622→655)
-- 2024 shows a slight dip — possibly reflecting paper difficulty changes
+- 2024 shows a slight dip  possibly reflecting paper difficulty changes
 - **Pass rate declining**: from 7.22% (2019) to 3.41% (2024) — competition is intensifying
 
 ### 🗺️ State Performance
@@ -73,7 +73,7 @@ analytics pipeline on 6 years of national entrance exam data.
 - Tier 1 states average ~475 score vs Tier 3 average ~441
 
 ### 🏫 Coaching ROI
-- **Self-study students** score highest on average (335.7) — quality > cost
+- **Self-study students** score highest on average (335.7)  quality > cost
 - Coaching fee does NOT linearly correlate with results
 - **Study hours matter more**: 12+ hrs/day students score 30+ marks above <6 hrs students
 
@@ -151,7 +151,7 @@ neet-jee-sql-analysis/
 ## 👤 Author
 
 **[MEHAK PANDEY]** — Data Analyst  
-📧 pandeymehak.217email@gmail.com 
+📧 pandeymehak.217@gmail.com 
 
 *Dataset is synthetically generated to simulate real NEET/JEE exam patterns based on publicly available cutoff data.*
 
