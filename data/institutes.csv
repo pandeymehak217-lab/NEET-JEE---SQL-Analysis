@@ -1,0 +1,51 @@
+institute_id,institute_name,city,state,institute_type,monthly_fee,batch_size,founded_year,rating
+INS001,Allen Career Institute,Kolkata,West Bengal,Premium,20000,51,2002,3.3
+INS002,Resonance,Jodhpur,Rajasthan,Budget,8000,95,2008,3.1
+INS003,FIITJEE,Kota,Rajasthan,Mid-Range,5000,91,2001,4.4
+INS004,Aakash Institute,Muzaffarpur,Bihar,Mid-Range,0,95,2003,4.6
+INS005,Narayana,Mumbai,Maharashtra,Budget,25000,55,1999,3.4
+INS006,Sri Chaitanya,Indore,Madhya Pradesh,Premium,30000,32,2006,4.7
+INS007,Vibrant Academy,Thiruvananthapuram,Kerala,Budget,0,88,1998,4.9
+INS008,Bansal Classes,New Delhi,Delhi,Budget,25000,93,2001,4.4
+INS009,Motion IIT JEE,Nagpur,Maharashtra,Mid-Range,20000,30,2002,4.7
+INS010,Career Point,Dwarka,Delhi,Mid-Range,25000,40,2006,3.7
+INS011,Brilliant Study Centre,Howrah,West Bengal,Budget,8000,97,2015,3.3
+INS012,BASE Institute,Patna,Bihar,Premium,30000,54,2015,4.4
+INS013,Lakshya Institute,Karimnagar,Telangana,Mid-Range,5000,49,1996,4.6
+INS014,Vidyamandir Classes,Dwarka,Delhi,Premium,25000,47,2015,4.0
+INS015,IITian's Pace,Hisar,Haryana,Mid-Range,20000,37,2002,4.5
+INS016,Nucleus Education,Surat,Gujarat,Budget,30000,94,2007,3.7
+INS017,PW (Physics Wallah),Guntur,Andhra Pradesh,Mid-Range,5000,34,1999,4.3
+INS018,Unacademy,Gwalior,Madhya Pradesh,Mid-Range,8000,69,2007,4.2
+INS019,BYJU'S,Varanasi,Uttar Pradesh,Mid-Range,5000,107,2018,3.2
+INS020,Vedantu,Hisar,Haryana,Budget,25000,34,2004,3.9
+INS021,Self Study,Lucknow,Uttar Pradesh,Online,20000,84,2000,4.0
+INS022,School Only,Jodhpur,Rajasthan,Mid-Range,15000,39,2006,4.5
+INS023,Local Coaching,Vadodara,Gujarat,Online,25000,82,1995,3.2
+INS024,Online Only,Mysuru,Karnataka,Mid-Range,15000,92,1997,3.2
+INS025,Toppr,Lucknow,Uttar Pradesh,Online,12000,36,2016,4.0
+INS026,Regional Institute 1,Ahmedabad,Gujarat,Mid-Range,30000,47,2012,4.5
+INS027,Regional Institute 2,Patna,Bihar,Budget,30000,105,2015,3.7
+INS028,Regional Institute 3,Hisar,Haryana,Mid-Range,15000,48,1997,3.7
+INS029,Regional Institute 4,Kozhikode,Kerala,Mid-Range,15000,20,1997,4.4
+INS030,Regional Institute 5,Mumbai,Maharashtra,Premium,5000,62,1997,4.0
+INS031,Regional Institute 6,Madurai,Tamil Nadu,Mid-Range,12000,112,2013,4.2
+INS032,Regional Institute 7,Warangal,Telangana,Budget,15000,32,1998,4.3
+INS033,Regional Institute 8,Mysuru,Karnataka,Mid-Range,5000,106,2015,5.0
+INS034,Regional Institute 9,Kota,Rajasthan,Mid-Range,25000,33,2002,3.4
+INS035,Regional Institute 10,Surat,Gujarat,Premium,12000,55,2009,3.5
+INS036,Regional Institute 11,Gurugram,Haryana,Mid-Range,8000,26,2015,5.0
+INS037,Regional Institute 12,Chandigarh,Punjab,Online,15000,41,2008,4.0
+INS038,Regional Institute 13,Warangal,Telangana,Online,12000,68,1995,5.0
+INS039,Regional Institute 14,Coimbatore,Tamil Nadu,Mid-Range,0,39,2001,3.6
+INS040,Regional Institute 15,Nagpur,Maharashtra,Budget,5000,115,2005,3.1
+INS041,Regional Institute 16,Thiruvananthapuram,Kerala,Mid-Range,12000,27,2011,3.2
+INS042,Regional Institute 17,Vijayawada,Andhra Pradesh,Budget,15000,71,1998,4.9
+INS043,Regional Institute 18,Kochi,Kerala,Budget,5000,99,1997,3.8
+INS044,Regional Institute 19,Kozhikode,Kerala,Mid-Range,20000,46,2016,4.4
+INS045,Regional Institute 20,Warangal,Telangana,Mid-Range,20000,78,2005,4.9
+INS046,Regional Institute 21,Gurugram,Haryana,Premium,8000,29,2012,3.4
+INS047,Regional Institute 22,Chennai,Tamil Nadu,Online,8000,51,2006,3.6
+INS048,Regional Institute 23,Varanasi,Uttar Pradesh,Budget,5000,105,2012,3.6
+INS049,Regional Institute 24,Kolkata,West Bengal,Online,12000,53,1998,4.8
+INS050,Regional Institute 25,Muzaffarpur,Bihar,Premium,20000,97,2001,4.4

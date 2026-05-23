@@ -1,0 +1,626 @@
+allocation_id,student_id,score_id,exam_type,exam_year,college_name,college_type,branch,category,state,round_number,fee_per_year,hostel_required
+ALLOC00001,STU0001,SC000001,JEE_Advanced,2019,NIT Warangal,IIT,Engineering Physics,SC,Telangana,2,800000,0
+ALLOC00002,STU0001,SC000002,JEE_Advanced,2020,NIT Surathkal,IIT,Electronics,SC,Telangana,3,100000,1
+ALLOC00003,STU0001,SC000003,JEE_Advanced,2021,IIT Guwahati,IIT,Chemical,SC,Telangana,4,75000,0
+ALLOC00004,STU0008,SC000013,JEE_Advanced,2024,NIT Warangal,IIT,Computer Science,SC,Karnataka,2,150000,1
+ALLOC00005,STU0014,SC000019,JEE_Advanced,2020,NIT Trichy,IIT,Chemical,SC,Telangana,1,200000,1
+ALLOC00006,STU0014,SC000020,JEE_Advanced,2021,NIT Warangal,IIT,Computer Science,SC,Telangana,1,500000,1
+ALLOC00007,STU0016,SC000022,JEE_Advanced,2023,BITS Pilani,IIT,Computer Science,General,Kerala,6,150000,1
+ALLOC00008,STU0016,SC000023,JEE_Advanced,2024,NIT Calicut,IIT,Computer Science,General,Kerala,1,150000,0
+ALLOC00009,STU0019,SC000027,JEE_Advanced,2023,NIT Warangal,IIT,Mechanical,General,Delhi,1,150000,1
+ALLOC00010,STU0020,SC000028,JEE_Advanced,2020,NIT Calicut,IIT,Computer Science,SC,Tamil Nadu,2,25000,0
+ALLOC00011,STU0021,SC000029,JEE_Advanced,2020,NIT Calicut,IIT,Computer Science,General,Uttar Pradesh,5,800000,1
+ALLOC00012,STU0021,SC000030,JEE_Advanced,2021,BITS Pilani,IIT,Computer Science,General,Uttar Pradesh,2,100000,1
+ALLOC00013,STU0025,SC000035,JEE_Advanced,2022,BITS Pilani,IIT,Mechanical,General,West Bengal,5,500000,0
+ALLOC00014,STU0025,SC000036,JEE_Advanced,2023,NIT Calicut,IIT,Electrical,General,West Bengal,2,800000,1
+ALLOC00015,STU0026,SC000037,JEE_Advanced,2022,NIT Calicut,IIT,Computer Science,General,Tamil Nadu,4,100000,1
+ALLOC00016,STU0026,SC000038,JEE_Advanced,2023,NIT Trichy,IIT,Civil,General,Tamil Nadu,4,25000,1
+ALLOC00017,STU0026,SC000039,JEE_Advanced,2024,IIT Hyderabad,IIT,Civil,General,Tamil Nadu,3,50000,1
+ALLOC00018,STU0027,SC000040,JEE_Main,2023,State Engineering College 76,State,Electronics,SC,Rajasthan,6,100000,1
+ALLOC00019,STU0027,SC000041,JEE_Main,2024,State Engineering College 52,State,Electrical,SC,Rajasthan,2,100000,1
+ALLOC00020,STU0031,SC000045,NEET,2022,AIIMS Bhopal,Government,MBBS,General,Gujarat,1,150000,1
+ALLOC00021,STU0040,SC000054,JEE_Advanced,2023,NIT Warangal,IIT,Computer Science,General,Telangana,4,800000,1
+ALLOC00022,STU0040,SC000055,JEE_Advanced,2024,BITS Pilani,IIT,Electronics,General,Telangana,2,150000,1
+ALLOC00023,STU0041,SC000056,JEE_Advanced,2021,IIT Indore,IIT,Computer Science,General,Delhi,1,100000,1
+ALLOC00024,STU0041,SC000057,JEE_Advanced,2022,IIT Hyderabad,IIT,Computer Science,General,Delhi,5,75000,0
+ALLOC00025,STU0047,SC000067,JEE_Advanced,2021,BITS Pilani,IIT,Electrical,OBC,Karnataka,4,25000,1
+ALLOC00026,STU0048,SC000068,JEE_Advanced,2020,NIT Warangal,IIT,Computer Science,OBC,West Bengal,3,25000,0
+ALLOC00027,STU0049,SC000069,JEE_Advanced,2019,IIT Hyderabad,IIT,Chemical,ST,West Bengal,4,800000,0
+ALLOC00028,STU0049,SC000070,JEE_Advanced,2020,NIT Warangal,IIT,Computer Science,ST,West Bengal,4,75000,1
+ALLOC00029,STU0051,SC000073,JEE_Main,2019,State Engineering College 76,State,Mechanical,ST,Tamil Nadu,1,500000,0
+ALLOC00030,STU0054,SC000081,JEE_Main,2024,State Engineering College 93,State,Computer Science,ST,Punjab,2,800000,1
+ALLOC00031,STU0065,SC000099,JEE_Advanced,2020,NIT Warangal,IIT,Civil,SC,Andhra Pradesh,5,150000,0
+ALLOC00032,STU0065,SC000100,JEE_Advanced,2021,NIT Warangal,IIT,Chemical,SC,Andhra Pradesh,5,25000,1
+ALLOC00033,STU0065,SC000101,JEE_Advanced,2022,NIT Warangal,IIT,Electronics,SC,Andhra Pradesh,1,75000,1
+ALLOC00034,STU0073,SC000115,JEE_Advanced,2020,BITS Pilani,IIT,Electrical,General,Maharashtra,5,25000,1
+ALLOC00035,STU0074,SC000116,JEE_Main,2019,State Engineering College 41,State,Computer Science,SC,Uttar Pradesh,1,25000,1
+ALLOC00036,STU0077,SC000119,JEE_Advanced,2019,NIT Trichy,IIT,Mechanical,SC,Rajasthan,5,800000,0
+ALLOC00037,STU0079,SC000122,JEE_Main,2022,State Engineering College 64,State,Chemical,SC,Bihar,6,100000,0
+ALLOC00038,STU0079,SC000123,JEE_Main,2023,State Engineering College 87,State,Computer Science,SC,Bihar,2,150000,0
+ALLOC00039,STU0081,SC000125,NEET,2021,Private Medical College 11,Private,BDS,ST,Karnataka,3,150000,0
+ALLOC00040,STU0085,SC000129,JEE_Main,2020,State Engineering College 46,State,Electrical,OBC,Kerala,1,500000,1
+ALLOC00041,STU0092,SC000138,JEE_Advanced,2019,NIT Calicut,IIT,Electronics,SC,Uttar Pradesh,3,800000,1
+ALLOC00042,STU0094,SC000140,JEE_Main,2019,State Engineering College 67,State,Electronics,OBC,Delhi,6,75000,0
+ALLOC00043,STU0101,SC000151,JEE_Advanced,2022,NIT Trichy,IIT,Mechanical,General,Andhra Pradesh,6,800000,0
+ALLOC00044,STU0101,SC000152,JEE_Advanced,2023,IIT Hyderabad,IIT,Electronics,General,Andhra Pradesh,3,200000,1
+ALLOC00045,STU0103,SC000156,JEE_Main,2022,State Engineering College 27,State,Electronics,SC,Uttar Pradesh,6,150000,0
+ALLOC00046,STU0106,SC000163,JEE_Advanced,2023,NIT Trichy,IIT,Mechanical,General,Karnataka,1,25000,1
+ALLOC00047,STU0106,SC000164,JEE_Advanced,2024,NIT Calicut,IIT,Chemical,General,Karnataka,4,50000,1
+ALLOC00048,STU0107,SC000165,JEE_Main,2019,State Engineering College 25,State,Electrical,SC,Madhya Pradesh,4,500000,1
+ALLOC00049,STU0108,SC000166,JEE_Main,2023,State Engineering College 3,State,Chemical,SC,Rajasthan,2,150000,1
+ALLOC00050,STU0109,SC000167,JEE_Advanced,2022,NIT Surathkal,IIT,Electronics,OBC,West Bengal,4,50000,0
+ALLOC00051,STU0116,SC000176,JEE_Advanced,2022,NIT Surathkal,IIT,Computer Science,General,Gujarat,6,500000,1
+ALLOC00052,STU0123,SC000186,JEE_Advanced,2022,IIT Hyderabad,IIT,Electronics,SC,Telangana,3,150000,1
+ALLOC00053,STU0126,SC000193,JEE_Advanced,2020,NIT Trichy,IIT,Electronics,SC,Haryana,2,150000,0
+ALLOC00054,STU0126,SC000194,JEE_Advanced,2021,NIT Calicut,IIT,Computer Science,SC,Haryana,2,100000,0
+ALLOC00055,STU0134,SC000204,JEE_Advanced,2022,NIT Surathkal,IIT,Mechanical,General,Bihar,5,500000,1
+ALLOC00056,STU0135,SC000205,JEE_Advanced,2019,IIT BHU,IIT,Civil,ST,Tamil Nadu,5,50000,1
+ALLOC00057,STU0135,SC000206,JEE_Advanced,2020,IIT Hyderabad,IIT,Electronics,ST,Tamil Nadu,1,150000,0
+ALLOC00058,STU0135,SC000207,JEE_Advanced,2021,NIT Surathkal,IIT,Mechanical,ST,Tamil Nadu,2,500000,0
+ALLOC00059,STU0137,SC000209,JEE_Advanced,2023,IIT Hyderabad,IIT,Electronics,General,Andhra Pradesh,3,200000,0
+ALLOC00060,STU0137,SC000210,JEE_Advanced,2024,IIT Guwahati,IIT,Chemical,General,Andhra Pradesh,4,50000,0
+ALLOC00061,STU0138,SC000211,JEE_Advanced,2019,NIT Calicut,IIT,Mechanical,OBC,Tamil Nadu,2,75000,0
+ALLOC00062,STU0138,SC000212,JEE_Advanced,2020,NIT Trichy,IIT,Mechanical,OBC,Tamil Nadu,6,150000,1
+ALLOC00063,STU0138,SC000213,JEE_Advanced,2021,NIT Warangal,IIT,Electrical,OBC,Tamil Nadu,1,75000,0
+ALLOC00064,STU0140,SC000215,NEET,2023,Private Medical College 13,Private,MBBS,ST,Andhra Pradesh,6,200000,1
+ALLOC00065,STU0143,SC000219,JEE_Advanced,2020,NIT Calicut,IIT,Mechanical,EWS,Telangana,5,25000,0
+ALLOC00066,STU0144,SC000222,JEE_Advanced,2022,NIT Calicut,IIT,Computer Science,SC,Kerala,4,500000,1
+ALLOC00067,STU0145,SC000223,JEE_Advanced,2021,NIT Warangal,IIT,Electrical,General,West Bengal,1,500000,0
+ALLOC00068,STU0146,SC000224,JEE_Advanced,2019,NIT Calicut,IIT,Computer Science,General,Telangana,5,100000,1
+ALLOC00069,STU0151,SC000232,JEE_Main,2021,State Engineering College 90,State,Computer Science,SC,Maharashtra,6,200000,0
+ALLOC00070,STU0152,SC000233,JEE_Advanced,2019,NIT Trichy,IIT,Computer Science,OBC,Delhi,2,500000,1
+ALLOC00071,STU0152,SC000234,JEE_Advanced,2020,NIT Calicut,IIT,Electronics,OBC,Delhi,4,800000,1
+ALLOC00072,STU0152,SC000235,JEE_Advanced,2021,BITS Pilani,IIT,Mechanical,OBC,Delhi,6,100000,0
+ALLOC00073,STU0156,SC000240,JEE_Advanced,2021,NIT Warangal,IIT,Computer Science,EWS,Rajasthan,5,500000,1
+ALLOC00074,STU0163,SC000248,JEE_Main,2020,State Engineering College 28,State,Electronics,SC,Telangana,5,500000,1
+ALLOC00075,STU0163,SC000249,JEE_Main,2021,State Engineering College 41,State,Computer Science,SC,Telangana,4,50000,0
+ALLOC00076,STU0165,SC000251,JEE_Main,2019,State Engineering College 4,State,Chemical,ST,Kerala,3,200000,1
+ALLOC00077,STU0171,SC000257,JEE_Main,2024,State Engineering College 86,State,Computer Science,ST,Madhya Pradesh,2,150000,1
+ALLOC00078,STU0176,SC000263,JEE_Advanced,2020,NIT Warangal,IIT,Mechanical,General,Delhi,6,75000,1
+ALLOC00079,STU0182,SC000272,NEET,2021,RNT Medical College,Government,MBBS,SC,Gujarat,5,150000,0
+ALLOC00080,STU0184,SC000274,JEE_Advanced,2019,NIT Warangal,IIT,Mechanical,General,Madhya Pradesh,4,800000,1
+ALLOC00081,STU0184,SC000275,JEE_Advanced,2020,BITS Pilani,IIT,Electronics,General,Madhya Pradesh,5,500000,0
+ALLOC00082,STU0189,SC000280,NEET,2020,Private Medical College 34,Private,BAMS,ST,Karnataka,5,500000,0
+ALLOC00083,STU0194,SC000287,NEET,2023,Private Medical College 37,Private,BHMS,ST,Bihar,3,50000,0
+ALLOC00084,STU0207,SC000309,JEE_Advanced,2022,NIT Surathkal,IIT,Mechanical,EWS,Punjab,6,150000,0
+ALLOC00085,STU0207,SC000310,JEE_Advanced,2023,NIT Surathkal,IIT,Civil,EWS,Punjab,3,800000,1
+ALLOC00086,STU0208,SC000311,JEE_Advanced,2019,NIT Warangal,IIT,Electronics,EWS,Punjab,4,75000,1
+ALLOC00087,STU0209,SC000312,JEE_Main,2022,State Engineering College 39,State,Computer Science,SC,Punjab,6,75000,1
+ALLOC00088,STU0209,SC000313,JEE_Main,2023,State Engineering College 72,State,Electronics,SC,Punjab,1,200000,1
+ALLOC00089,STU0215,SC000323,JEE_Advanced,2021,NIT Calicut,IIT,Chemical,General,Madhya Pradesh,2,800000,1
+ALLOC00090,STU0215,SC000324,JEE_Advanced,2022,NIT Trichy,IIT,Electronics,General,Madhya Pradesh,1,100000,0
+ALLOC00091,STU0219,SC000329,JEE_Advanced,2019,IIT Hyderabad,IIT,Electronics,General,Rajasthan,1,100000,1
+ALLOC00092,STU0219,SC000330,JEE_Advanced,2020,IIT Indore,IIT,Computer Science,General,Rajasthan,5,25000,0
+ALLOC00093,STU0228,SC000343,JEE_Advanced,2021,NIT Surathkal,IIT,Electronics,General,Rajasthan,5,50000,0
+ALLOC00094,STU0228,SC000344,JEE_Advanced,2022,BITS Pilani,IIT,Mechanical,General,Rajasthan,3,800000,1
+ALLOC00095,STU0228,SC000345,JEE_Advanced,2023,NIT Calicut,IIT,Computer Science,General,Rajasthan,6,800000,1
+ALLOC00096,STU0229,SC000346,JEE_Main,2022,State Engineering College 4,State,Computer Science,SC,Bihar,5,100000,0
+ALLOC00097,STU0230,SC000349,JEE_Advanced,2022,NIT Surathkal,IIT,Electronics,General,West Bengal,4,800000,1
+ALLOC00098,STU0239,SC000363,JEE_Advanced,2023,NIT Calicut,IIT,Chemical,OBC,Karnataka,1,800000,1
+ALLOC00099,STU0239,SC000364,JEE_Advanced,2024,NIT Trichy,IIT,Electronics,OBC,Karnataka,2,500000,1
+ALLOC00100,STU0241,SC000367,JEE_Main,2020,State Engineering College 94,State,Electronics,ST,Telangana,5,500000,0
+ALLOC00101,STU0241,SC000368,JEE_Main,2021,State Engineering College 52,State,Electrical,ST,Telangana,2,500000,0
+ALLOC00102,STU0244,SC000371,JEE_Advanced,2024,BITS Pilani,IIT,Computer Science,General,Madhya Pradesh,1,100000,0
+ALLOC00103,STU0251,SC000382,NEET,2024,Private Medical College 48,Private,BAMS,ST,Telangana,2,150000,1
+ALLOC00104,STU0259,SC000396,JEE_Main,2020,State Engineering College 39,State,Computer Science,ST,Rajasthan,3,500000,1
+ALLOC00105,STU0268,SC000406,JEE_Advanced,2019,NIT Surathkal,IIT,Chemical,EWS,Rajasthan,3,800000,1
+ALLOC00106,STU0274,SC000413,JEE_Advanced,2019,NIT Trichy,IIT,Civil,OBC,Bihar,2,500000,1
+ALLOC00107,STU0285,SC000430,NEET,2019,Private Medical College 18,Private,B.V.Sc,SC,Andhra Pradesh,2,150000,1
+ALLOC00108,STU0285,SC000431,NEET,2020,AIIMS Bhopal,Government,MBBS,SC,Andhra Pradesh,1,800000,1
+ALLOC00109,STU0287,SC000434,JEE_Main,2024,State Engineering College 22,State,Computer Science,ST,Uttar Pradesh,5,25000,0
+ALLOC00110,STU0292,SC000440,JEE_Main,2024,State Engineering College 90,State,Computer Science,ST,Rajasthan,5,100000,1
+ALLOC00111,STU0293,SC000441,JEE_Advanced,2020,BITS Pilani,IIT,Computer Science,SC,Karnataka,1,25000,0
+ALLOC00112,STU0299,SC000450,NEET,2019,Private Medical College 2,Private,MBBS,SC,Rajasthan,4,200000,0
+ALLOC00113,STU0302,SC000454,NEET,2020,Private Medical College 19,Private,BDS,ST,Bihar,4,500000,1
+ALLOC00114,STU0304,SC000456,JEE_Advanced,2019,BITS Pilani,IIT,Computer Science,OBC,Tamil Nadu,1,75000,0
+ALLOC00115,STU0304,SC000457,JEE_Advanced,2020,NIT Warangal,IIT,Computer Science,OBC,Tamil Nadu,3,75000,1
+ALLOC00116,STU0305,SC000458,JEE_Advanced,2021,NIT Trichy,IIT,Electrical,SC,Gujarat,1,200000,1
+ALLOC00117,STU0308,SC000462,NEET,2020,Private Medical College 21,Private,MBBS,ST,Rajasthan,3,75000,1
+ALLOC00118,STU0308,SC000463,NEET,2021,Government Medical College Kozhikode,Government,MBBS,ST,Rajasthan,1,75000,1
+ALLOC00119,STU0310,SC000466,NEET,2022,VMMC New Delhi,Government,BAMS,SC,Gujarat,6,100000,0
+ALLOC00120,STU0316,SC000475,JEE_Main,2022,State Engineering College 29,State,Computer Science,SC,Bihar,3,500000,1
+ALLOC00121,STU0318,SC000477,NEET,2024,Seth GS Medical College,Government,MBBS,ST,Tamil Nadu,5,150000,1
+ALLOC00122,STU0331,SC000497,JEE_Advanced,2021,NIT Surathkal,IIT,Electronics,OBC,Rajasthan,4,50000,1
+ALLOC00123,STU0334,SC000501,JEE_Advanced,2022,NIT Warangal,IIT,Electrical,EWS,Tamil Nadu,6,200000,0
+ALLOC00124,STU0334,SC000502,JEE_Advanced,2023,NIT Calicut,IIT,Computer Science,EWS,Tamil Nadu,1,100000,0
+ALLOC00125,STU0337,SC000507,JEE_Advanced,2019,BITS Pilani,IIT,Computer Science,General,Rajasthan,6,800000,0
+ALLOC00126,STU0338,SC000508,JEE_Advanced,2019,IIT Guwahati,IIT,Mechanical,General,Haryana,3,75000,0
+ALLOC00127,STU0344,SC000516,NEET,2021,Gandhi Medical College Hyderabad,Government,BDS,SC,Bihar,4,200000,1
+ALLOC00128,STU0346,SC000519,JEE_Advanced,2020,NIT Surathkal,IIT,Electronics,General,Kerala,1,75000,0
+ALLOC00129,STU0353,SC000527,JEE_Advanced,2019,NIT Warangal,IIT,Civil,OBC,West Bengal,5,150000,1
+ALLOC00130,STU0353,SC000528,JEE_Advanced,2020,NIT Calicut,IIT,Mechanical,OBC,West Bengal,4,150000,1
+ALLOC00131,STU0353,SC000529,JEE_Advanced,2021,NIT Trichy,IIT,Computer Science,OBC,West Bengal,5,75000,0
+ALLOC00132,STU0354,SC000530,NEET,2022,KMC Manipal,Government,BDS,OBC,Haryana,3,100000,1
+ALLOC00133,STU0357,SC000536,JEE_Main,2021,State Engineering College 82,State,Computer Science,SC,Bihar,2,200000,1
+ALLOC00134,STU0362,SC000541,JEE_Main,2022,State Engineering College 17,State,Chemical,ST,Telangana,5,500000,0
+ALLOC00135,STU0368,SC000550,JEE_Main,2021,State Engineering College 64,State,Mechanical,ST,Bihar,5,50000,0
+ALLOC00136,STU0371,SC000553,NEET,2020,Private Medical College 33,Private,MBBS,ST,Maharashtra,6,800000,1
+ALLOC00137,STU0371,SC000554,NEET,2021,Grant Medical College,Government,MBBS,ST,Maharashtra,3,25000,1
+ALLOC00138,STU0372,SC000555,JEE_Advanced,2022,NIT Surathkal,IIT,Mechanical,General,Andhra Pradesh,5,200000,0
+ALLOC00139,STU0376,SC000560,JEE_Advanced,2022,NIT Surathkal,IIT,Mechanical,SC,Uttar Pradesh,5,75000,1
+ALLOC00140,STU0378,SC000562,JEE_Main,2023,State Engineering College 7,State,Civil,SC,Haryana,6,200000,1
+ALLOC00141,STU0378,SC000563,JEE_Main,2024,State Engineering College 54,State,Civil,SC,Haryana,1,75000,0
+ALLOC00142,STU0381,SC000567,NEET,2020,Government Medical College Kozhikode,Government,BDS,ST,Tamil Nadu,6,500000,0
+ALLOC00143,STU0388,SC000576,NEET,2023,Private Medical College 7,Private,BDS,ST,Delhi,6,200000,1
+ALLOC00144,STU0393,SC000585,JEE_Main,2020,State Engineering College 28,State,Mechanical,ST,Haryana,2,200000,0
+ALLOC00145,STU0395,SC000589,JEE_Advanced,2024,NIT Trichy,IIT,Computer Science,General,Gujarat,3,150000,1
+ALLOC00146,STU0397,SC000591,JEE_Advanced,2023,NIT Surathkal,IIT,Computer Science,SC,Rajasthan,5,150000,1
+ALLOC00147,STU0397,SC000592,JEE_Advanced,2024,NIT Warangal,IIT,Electronics,SC,Rajasthan,6,200000,1
+ALLOC00148,STU0399,SC000594,JEE_Advanced,2019,NIT Trichy,IIT,Computer Science,ST,Tamil Nadu,2,100000,0
+ALLOC00149,STU0400,SC000595,JEE_Main,2021,State Engineering College 74,State,Electronics,ST,Tamil Nadu,1,800000,1
+ALLOC00150,STU0405,SC000602,JEE_Advanced,2023,IIT Guwahati,IIT,Computer Science,OBC,Karnataka,3,100000,0
+ALLOC00151,STU0405,SC000603,JEE_Advanced,2024,NIT Trichy,IIT,Computer Science,OBC,Karnataka,3,100000,0
+ALLOC00152,STU0411,SC000609,JEE_Advanced,2022,BITS Pilani,IIT,Computer Science,SC,Maharashtra,4,75000,0
+ALLOC00153,STU0423,SC000625,JEE_Advanced,2021,NIT Surathkal,IIT,Mechanical,SC,Telangana,6,200000,1
+ALLOC00154,STU0423,SC000626,JEE_Advanced,2022,NIT Calicut,IIT,Chemical,SC,Telangana,5,150000,1
+ALLOC00155,STU0423,SC000627,JEE_Advanced,2023,NIT Surathkal,IIT,Electronics,SC,Telangana,3,800000,0
+ALLOC00156,STU0433,SC000640,JEE_Advanced,2021,NIT Warangal,IIT,Mechanical,General,Uttar Pradesh,5,150000,0
+ALLOC00157,STU0433,SC000641,JEE_Advanced,2022,NIT Trichy,IIT,Computer Science,General,Uttar Pradesh,6,200000,0
+ALLOC00158,STU0433,SC000642,JEE_Advanced,2023,BITS Pilani,IIT,Electronics,General,Uttar Pradesh,3,800000,1
+ALLOC00159,STU0436,SC000646,JEE_Advanced,2021,BITS Pilani,IIT,Electrical,OBC,Gujarat,5,25000,1
+ALLOC00160,STU0438,SC000648,JEE_Advanced,2022,NIT Calicut,IIT,Computer Science,SC,Andhra Pradesh,5,100000,1
+ALLOC00161,STU0445,SC000656,JEE_Advanced,2021,BITS Pilani,IIT,Computer Science,OBC,Kerala,6,50000,1
+ALLOC00162,STU0452,SC000664,JEE_Advanced,2022,NIT Surathkal,IIT,Mechanical,SC,Haryana,5,150000,1
+ALLOC00163,STU0455,SC000668,JEE_Main,2023,State Engineering College 97,State,Civil,ST,Bihar,6,25000,1
+ALLOC00164,STU0457,SC000671,JEE_Advanced,2020,NIT Surathkal,IIT,Computer Science,ST,Bihar,4,75000,1
+ALLOC00165,STU0459,SC000674,JEE_Advanced,2019,NIT Calicut,IIT,Mechanical,SC,Kerala,1,100000,0
+ALLOC00166,STU0462,SC000677,JEE_Advanced,2019,NIT Calicut,IIT,Computer Science,General,Maharashtra,5,800000,1
+ALLOC00167,STU0467,SC000683,JEE_Advanced,2020,BITS Pilani,IIT,Electronics,General,Gujarat,3,25000,0
+ALLOC00168,STU0467,SC000684,JEE_Advanced,2021,NIT Warangal,IIT,Computer Science,General,Gujarat,3,75000,0
+ALLOC00169,STU0472,SC000690,NEET,2019,Private Medical College 17,Private,MBBS,ST,Delhi,5,25000,1
+ALLOC00170,STU0472,SC000691,NEET,2020,Private Medical College 19,Private,MBBS,ST,Delhi,1,500000,1
+ALLOC00171,STU0476,SC000697,JEE_Advanced,2024,BITS Pilani,IIT,Computer Science,OBC,Gujarat,4,100000,0
+ALLOC00172,STU0482,SC000707,JEE_Advanced,2022,NIT Trichy,IIT,Computer Science,General,Tamil Nadu,6,150000,1
+ALLOC00173,STU0482,SC000708,JEE_Advanced,2023,IIT Roorkee,IIT,Mechanical,General,Tamil Nadu,2,50000,1
+ALLOC00174,STU0485,SC000712,JEE_Advanced,2019,NIT Trichy,IIT,Electrical,OBC,Delhi,6,25000,0
+ALLOC00175,STU0486,SC000713,JEE_Advanced,2024,NIT Trichy,IIT,Computer Science,SC,Delhi,2,500000,1
+ALLOC00176,STU0487,SC000714,JEE_Advanced,2024,NIT Warangal,IIT,Mechanical,General,Karnataka,6,50000,1
+ALLOC00177,STU0492,SC000721,JEE_Advanced,2021,BITS Pilani,IIT,Chemical,EWS,Tamil Nadu,3,75000,1
+ALLOC00178,STU0492,SC000722,JEE_Advanced,2022,NIT Trichy,IIT,Engineering Physics,EWS,Tamil Nadu,4,500000,1
+ALLOC00179,STU0492,SC000723,JEE_Advanced,2023,IIT Hyderabad,IIT,Electronics,EWS,Tamil Nadu,1,800000,0
+ALLOC00180,STU0495,SC000728,JEE_Advanced,2023,NIT Surathkal,IIT,Computer Science,EWS,Bihar,3,500000,1
+ALLOC00181,STU0495,SC000729,JEE_Advanced,2024,NIT Warangal,IIT,Engineering Physics,EWS,Bihar,6,25000,0
+ALLOC00182,STU0497,SC000731,NEET,2020,BJ Medical College Pune,Government,B.V.Sc,ST,Rajasthan,2,25000,0
+ALLOC00183,STU0498,SC000732,JEE_Advanced,2023,NIT Trichy,IIT,Civil,SC,West Bengal,1,100000,0
+ALLOC00184,STU0498,SC000733,JEE_Advanced,2024,NIT Trichy,IIT,Computer Science,SC,West Bengal,5,25000,0
+ALLOC00185,STU0499,SC000736,JEE_Main,2021,State Engineering College 64,State,Computer Science,SC,Rajasthan,6,500000,1
+ALLOC00186,STU0500,SC000738,NEET,2020,Gandhi Medical College Hyderabad,Government,MBBS,SC,Telangana,1,500000,0
+ALLOC00187,STU0501,SC000739,JEE_Advanced,2021,NIT Surathkal,IIT,Computer Science,OBC,Uttar Pradesh,6,100000,0
+ALLOC00188,STU0502,SC000740,JEE_Main,2024,State Engineering College 51,State,Electronics,OBC,Uttar Pradesh,2,75000,1
+ALLOC00189,STU0505,SC000744,JEE_Main,2022,State Engineering College 49,State,Chemical,ST,Maharashtra,3,150000,1
+ALLOC00190,STU0507,SC000748,JEE_Advanced,2022,NIT Trichy,IIT,Computer Science,OBC,Karnataka,1,500000,0
+ALLOC00191,STU0507,SC000749,JEE_Advanced,2023,NIT Calicut,IIT,Electronics,OBC,Karnataka,6,100000,1
+ALLOC00192,STU0507,SC000750,JEE_Advanced,2024,IIT BHU,IIT,Electronics,OBC,Karnataka,5,75000,0
+ALLOC00193,STU0512,SC000756,JEE_Advanced,2020,NIT Surathkal,IIT,Computer Science,EWS,Telangana,1,25000,0
+ALLOC00194,STU0515,SC000760,JEE_Main,2023,State Engineering College 59,State,Computer Science,ST,Bihar,5,25000,1
+ALLOC00195,STU0517,SC000762,JEE_Advanced,2019,NIT Calicut,IIT,Mechanical,General,Telangana,5,25000,0
+ALLOC00196,STU0519,SC000766,NEET,2024,Grant Medical College,Government,MBBS,ST,Delhi,6,200000,1
+ALLOC00197,STU0524,SC000772,NEET,2023,Private Medical College 18,Private,MBBS,ST,Telangana,6,500000,1
+ALLOC00198,STU0535,SC000788,NEET,2021,Private Medical College 35,Private,BDS,ST,Bihar,4,200000,1
+ALLOC00199,STU0537,SC000792,JEE_Advanced,2019,BITS Pilani,IIT,Computer Science,General,Telangana,2,100000,1
+ALLOC00200,STU0545,SC000801,JEE_Advanced,2024,IIT BHU,IIT,Chemical,EWS,Karnataka,3,150000,1
+ALLOC00201,STU0546,SC000802,JEE_Main,2021,State Engineering College 78,State,Electrical,SC,Bihar,1,100000,1
+ALLOC00202,STU0549,SC000807,JEE_Main,2021,State Engineering College 68,State,Computer Science,SC,Maharashtra,6,500000,1
+ALLOC00203,STU0565,SC000827,JEE_Advanced,2019,NIT Warangal,IIT,Computer Science,General,Delhi,1,25000,1
+ALLOC00204,STU0571,SC000835,JEE_Advanced,2019,NIT Surathkal,IIT,Chemical,OBC,Kerala,2,150000,0
+ALLOC00205,STU0571,SC000836,JEE_Advanced,2020,NIT Trichy,IIT,Computer Science,OBC,Kerala,5,75000,0
+ALLOC00206,STU0583,SC000852,JEE_Main,2022,State Engineering College 60,State,Chemical,SC,Haryana,1,25000,0
+ALLOC00207,STU0588,SC000859,JEE_Advanced,2022,NIT Calicut,IIT,Electrical,General,Uttar Pradesh,4,200000,1
+ALLOC00208,STU0588,SC000860,JEE_Advanced,2023,IIT Hyderabad,IIT,Electronics,General,Uttar Pradesh,2,500000,1
+ALLOC00209,STU0590,SC000864,NEET,2020,BJ Medical College Pune,Government,BHMS,SC,Tamil Nadu,2,75000,1
+ALLOC00210,STU0591,SC000865,JEE_Advanced,2020,NIT Trichy,IIT,Computer Science,General,Maharashtra,2,100000,0
+ALLOC00211,STU0596,SC000872,NEET,2022,Seth GS Medical College,Government,BAMS,ST,Kerala,3,75000,0
+ALLOC00212,STU0600,SC000877,JEE_Advanced,2021,NIT Calicut,IIT,Chemical,OBC,Madhya Pradesh,2,500000,0
+ALLOC00213,STU0600,SC000878,JEE_Advanced,2022,IIT Guwahati,IIT,Chemical,OBC,Madhya Pradesh,5,25000,1
+ALLOC00214,STU0602,SC000881,JEE_Advanced,2020,IIT Indore,IIT,Electrical,EWS,Karnataka,6,25000,1
+ALLOC00215,STU0603,SC000882,JEE_Advanced,2022,NIT Trichy,IIT,Computer Science,General,Kerala,3,25000,1
+ALLOC00216,STU0603,SC000883,JEE_Advanced,2023,IIT Hyderabad,IIT,Civil,General,Kerala,2,25000,1
+ALLOC00217,STU0604,SC000884,JEE_Main,2023,State Engineering College 41,State,Mechanical,SC,West Bengal,4,800000,0
+ALLOC00218,STU0604,SC000885,JEE_Main,2024,State Engineering College 12,State,Computer Science,SC,West Bengal,4,50000,1
+ALLOC00219,STU0614,SC000900,JEE_Advanced,2019,BITS Pilani,IIT,Computer Science,OBC,Madhya Pradesh,5,50000,1
+ALLOC00220,STU0614,SC000901,JEE_Advanced,2020,NIT Calicut,IIT,Electrical,OBC,Madhya Pradesh,2,200000,0
+ALLOC00221,STU0614,SC000902,JEE_Advanced,2021,NIT Trichy,IIT,Computer Science,OBC,Madhya Pradesh,4,800000,0
+ALLOC00222,STU0616,SC000904,JEE_Advanced,2023,NIT Calicut,IIT,Computer Science,General,Tamil Nadu,1,800000,0
+ALLOC00223,STU0616,SC000905,JEE_Advanced,2024,IIT BHU,IIT,Electronics,General,Tamil Nadu,5,500000,1
+ALLOC00224,STU0620,SC000910,JEE_Advanced,2024,NIT Calicut,IIT,Engineering Physics,SC,Bihar,3,50000,1
+ALLOC00225,STU0624,SC000916,JEE_Main,2022,State Engineering College 61,State,Chemical,OBC,Punjab,3,150000,1
+ALLOC00226,STU0627,SC000922,NEET,2024,Lady Hardinge Medical College,Government,MBBS,SC,Andhra Pradesh,2,800000,1
+ALLOC00227,STU0628,SC000923,JEE_Main,2021,State Engineering College 24,State,Computer Science,SC,Bihar,3,800000,1
+ALLOC00228,STU0629,SC000924,JEE_Advanced,2022,NIT Calicut,IIT,Electronics,OBC,Haryana,5,800000,1
+ALLOC00229,STU0629,SC000925,JEE_Advanced,2023,NIT Warangal,IIT,Mechanical,OBC,Haryana,5,200000,0
+ALLOC00230,STU0630,SC000926,NEET,2021,Government Medical College Kozhikode,Government,BDS,SC,Bihar,4,25000,0
+ALLOC00231,STU0635,SC000935,NEET,2019,Private Medical College 47,Private,MBBS,ST,Bihar,6,100000,1
+ALLOC00232,STU0636,SC000936,JEE_Advanced,2023,NIT Trichy,IIT,Computer Science,General,Bihar,6,25000,1
+ALLOC00233,STU0641,SC000942,NEET,2021,Private Medical College 46,Private,BDS,SC,Maharashtra,1,800000,0
+ALLOC00234,STU0645,SC000949,JEE_Advanced,2020,NIT Surathkal,IIT,Mechanical,OBC,Gujarat,1,500000,0
+ALLOC00235,STU0651,SC000956,JEE_Advanced,2021,NIT Warangal,IIT,Computer Science,OBC,Maharashtra,6,150000,1
+ALLOC00236,STU0673,SC000989,JEE_Advanced,2019,IIT BHU,IIT,Computer Science,General,Kerala,6,500000,0
+ALLOC00237,STU0673,SC000990,JEE_Advanced,2020,NIT Trichy,IIT,Electronics,General,Kerala,6,200000,0
+ALLOC00238,STU0676,SC000994,JEE_Advanced,2021,NIT Warangal,IIT,Chemical,OBC,Uttar Pradesh,5,150000,0
+ALLOC00239,STU0686,SC001009,JEE_Advanced,2021,NIT Calicut,IIT,Computer Science,SC,Karnataka,6,25000,1
+ALLOC00240,STU0689,SC001012,NEET,2019,Private Medical College 12,Private,MBBS,SC,Maharashtra,5,50000,1
+ALLOC00241,STU0689,SC001014,NEET,2021,Private Medical College 47,Private,BDS,SC,Maharashtra,4,500000,0
+ALLOC00242,STU0699,SC001028,JEE_Advanced,2019,NIT Warangal,IIT,Computer Science,EWS,Karnataka,5,25000,1
+ALLOC00243,STU0700,SC001029,JEE_Advanced,2021,NIT Trichy,IIT,Mechanical,OBC,Delhi,2,150000,0
+ALLOC00244,STU0706,SC001037,JEE_Advanced,2022,NIT Surathkal,IIT,Chemical,General,West Bengal,2,500000,0
+ALLOC00245,STU0716,SC001052,JEE_Advanced,2019,NIT Surathkal,IIT,Electronics,SC,West Bengal,1,800000,1
+ALLOC00246,STU0720,SC001059,JEE_Advanced,2024,BITS Pilani,IIT,Mechanical,General,Delhi,2,150000,1
+ALLOC00247,STU0724,SC001064,JEE_Advanced,2024,NIT Warangal,IIT,Computer Science,SC,Tamil Nadu,6,150000,0
+ALLOC00248,STU0731,SC001073,JEE_Advanced,2022,NIT Calicut,IIT,Electronics,OBC,Uttar Pradesh,2,50000,1
+ALLOC00249,STU0732,SC001074,JEE_Advanced,2021,NIT Surathkal,IIT,Computer Science,OBC,Uttar Pradesh,5,500000,1
+ALLOC00250,STU0741,SC001090,JEE_Advanced,2021,NIT Calicut,IIT,Computer Science,General,West Bengal,5,100000,0
+ALLOC00251,STU0741,SC001091,JEE_Advanced,2022,NIT Calicut,IIT,Electronics,General,West Bengal,6,150000,1
+ALLOC00252,STU0742,SC001092,JEE_Advanced,2023,NIT Trichy,IIT,Mechanical,EWS,Delhi,6,75000,1
+ALLOC00253,STU0742,SC001093,JEE_Advanced,2024,NIT Trichy,IIT,Electronics,EWS,Delhi,2,25000,1
+ALLOC00254,STU0747,SC001101,JEE_Advanced,2022,NIT Surathkal,IIT,Computer Science,General,Uttar Pradesh,2,500000,0
+ALLOC00255,STU0748,SC001102,NEET,2022,Private Medical College 29,Private,MBBS,ST,Haryana,2,100000,0
+ALLOC00256,STU0750,SC001106,NEET,2021,Government Medical College Nagpur,Government,MBBS,SC,Punjab,1,75000,1
+ALLOC00257,STU0752,SC001109,NEET,2023,Private Medical College 26,Private,B.V.Sc,ST,West Bengal,2,150000,0
+ALLOC00258,STU0753,SC001110,NEET,2022,Gandhi Medical College Hyderabad,Government,BAMS,SC,West Bengal,5,800000,1
+ALLOC00259,STU0759,SC001119,JEE_Advanced,2024,NIT Surathkal,IIT,Electrical,General,Gujarat,4,500000,1
+ALLOC00260,STU0761,SC001122,JEE_Advanced,2022,NIT Warangal,IIT,Chemical,General,Andhra Pradesh,2,150000,1
+ALLOC00261,STU0763,SC001125,JEE_Main,2020,State Engineering College 79,State,Electronics,SC,West Bengal,3,50000,1
+ALLOC00262,STU0770,SC001134,JEE_Advanced,2022,BITS Pilani,IIT,Computer Science,ST,Bihar,4,200000,0
+ALLOC00263,STU0770,SC001135,JEE_Advanced,2023,NIT Calicut,IIT,Computer Science,ST,Bihar,3,75000,1
+ALLOC00264,STU0778,SC001148,JEE_Advanced,2021,NIT Surathkal,IIT,Computer Science,OBC,Gujarat,4,25000,1
+ALLOC00265,STU0784,SC001157,JEE_Main,2022,State Engineering College 1,State,Mechanical,ST,West Bengal,3,800000,1
+ALLOC00266,STU0786,SC001162,JEE_Advanced,2024,NIT Surathkal,IIT,Civil,SC,Tamil Nadu,1,800000,1
+ALLOC00267,STU0790,SC001166,JEE_Advanced,2019,NIT Calicut,IIT,Computer Science,OBC,Maharashtra,4,150000,0
+ALLOC00268,STU0792,SC001168,JEE_Advanced,2023,IIT Guwahati,IIT,Electronics,OBC,Uttar Pradesh,2,50000,0
+ALLOC00269,STU0800,SC001181,JEE_Advanced,2022,NIT Calicut,IIT,Electronics,OBC,Punjab,4,100000,0
+ALLOC00270,STU0800,SC001182,JEE_Advanced,2023,NIT Surathkal,IIT,Mechanical,OBC,Punjab,5,75000,0
+ALLOC00271,STU0801,SC001183,NEET,2024,KMC Manipal,Government,MBBS,OBC,Haryana,3,50000,1
+ALLOC00272,STU0806,SC001191,JEE_Main,2023,State Engineering College 2,State,Mechanical,ST,Maharashtra,3,100000,1
+ALLOC00273,STU0809,SC001195,JEE_Advanced,2022,NIT Trichy,IIT,Electronics,ST,Andhra Pradesh,6,200000,1
+ALLOC00274,STU0821,SC001215,JEE_Main,2023,State Engineering College 53,State,Computer Science,ST,Kerala,3,50000,0
+ALLOC00275,STU0830,SC001226,JEE_Advanced,2020,BITS Pilani,IIT,Mechanical,EWS,Tamil Nadu,1,50000,1
+ALLOC00276,STU0830,SC001227,JEE_Advanced,2021,NIT Calicut,IIT,Chemical,EWS,Tamil Nadu,5,50000,0
+ALLOC00277,STU0831,SC001228,NEET,2022,Christian Medical College Vellore,Government,MBBS,ST,Delhi,6,100000,1
+ALLOC00278,STU0840,SC001239,JEE_Advanced,2020,BITS Pilani,IIT,Computer Science,EWS,West Bengal,5,25000,0
+ALLOC00279,STU0840,SC001240,JEE_Advanced,2021,NIT Warangal,IIT,Electronics,EWS,West Bengal,1,75000,1
+ALLOC00280,STU0844,SC001248,JEE_Main,2019,State Engineering College 63,State,Mechanical,ST,Karnataka,3,500000,1
+ALLOC00281,STU0845,SC001249,JEE_Advanced,2019,IIT Guwahati,IIT,Chemical,General,Delhi,5,25000,0
+ALLOC00282,STU0845,SC001250,JEE_Advanced,2020,NIT Calicut,IIT,Computer Science,General,Delhi,4,150000,0
+ALLOC00283,STU0849,SC001255,JEE_Main,2023,State Engineering College 68,State,Computer Science,ST,Tamil Nadu,2,25000,0
+ALLOC00284,STU0850,SC001256,JEE_Advanced,2019,NIT Warangal,IIT,Mechanical,SC,Punjab,1,500000,1
+ALLOC00285,STU0850,SC001257,JEE_Advanced,2020,NIT Trichy,IIT,Mechanical,SC,Punjab,4,200000,1
+ALLOC00286,STU0850,SC001258,JEE_Advanced,2021,NIT Trichy,IIT,Computer Science,SC,Punjab,5,100000,1
+ALLOC00287,STU0853,SC001264,JEE_Advanced,2020,NIT Calicut,IIT,Computer Science,OBC,Maharashtra,2,500000,1
+ALLOC00288,STU0853,SC001265,JEE_Advanced,2021,BITS Pilani,IIT,Electronics,OBC,Maharashtra,2,25000,0
+ALLOC00289,STU0858,SC001275,JEE_Advanced,2023,IIT Guwahati,IIT,Mechanical,OBC,West Bengal,4,200000,1
+ALLOC00290,STU0863,SC001282,NEET,2023,Private Medical College 12,Private,B.V.Sc,ST,Karnataka,1,25000,0
+ALLOC00291,STU0872,SC001295,JEE_Advanced,2022,NIT Surathkal,IIT,Mechanical,EWS,Maharashtra,1,50000,0
+ALLOC00292,STU0874,SC001297,JEE_Advanced,2022,NIT Trichy,IIT,Mechanical,OBC,Gujarat,1,25000,1
+ALLOC00293,STU0875,SC001298,JEE_Advanced,2023,NIT Warangal,IIT,Electronics,ST,Gujarat,2,500000,1
+ALLOC00294,STU0875,SC001299,JEE_Advanced,2024,NIT Warangal,IIT,Civil,ST,Gujarat,6,75000,0
+ALLOC00295,STU0877,SC001301,JEE_Advanced,2021,NIT Warangal,IIT,Computer Science,EWS,Rajasthan,1,25000,0
+ALLOC00296,STU0877,SC001302,JEE_Advanced,2022,NIT Calicut,IIT,Mechanical,EWS,Rajasthan,2,75000,0
+ALLOC00297,STU0890,SC001320,JEE_Advanced,2020,BITS Pilani,IIT,Electronics,EWS,Haryana,6,500000,0
+ALLOC00298,STU0893,SC001325,JEE_Advanced,2020,NIT Trichy,IIT,Electronics,OBC,Maharashtra,1,200000,0
+ALLOC00299,STU0894,SC001326,JEE_Main,2020,State Engineering College 75,State,Electrical,ST,Karnataka,1,800000,0
+ALLOC00300,STU0910,SC001346,JEE_Advanced,2021,NIT Warangal,IIT,Electronics,ST,Haryana,2,75000,1
+ALLOC00301,STU0910,SC001347,JEE_Advanced,2022,NIT Warangal,IIT,Mechanical,ST,Haryana,4,100000,1
+ALLOC00302,STU0912,SC001350,JEE_Main,2020,State Engineering College 69,State,Civil,SC,Haryana,2,150000,0
+ALLOC00303,STU0915,SC001353,NEET,2022,Kasturba Medical College,Government,MBBS,SC,Madhya Pradesh,5,800000,1
+ALLOC00304,STU0916,SC001355,JEE_Main,2024,State Engineering College 79,State,Computer Science,ST,Gujarat,5,50000,0
+ALLOC00305,STU0917,SC001356,JEE_Advanced,2023,BITS Pilani,IIT,Computer Science,ST,Kerala,6,100000,0
+ALLOC00306,STU0918,SC001357,JEE_Advanced,2019,NIT Surathkal,IIT,Electronics,General,Rajasthan,5,200000,1
+ALLOC00307,STU0921,SC001361,JEE_Advanced,2019,NIT Warangal,IIT,Electrical,OBC,Telangana,6,100000,1
+ALLOC00308,STU0921,SC001362,JEE_Advanced,2020,NIT Calicut,IIT,Mechanical,OBC,Telangana,6,50000,1
+ALLOC00309,STU0925,SC001366,JEE_Advanced,2023,IIT Roorkee,IIT,Mechanical,EWS,Delhi,1,200000,1
+ALLOC00310,STU0928,SC001369,JEE_Advanced,2022,BITS Pilani,IIT,Electronics,OBC,Madhya Pradesh,2,25000,0
+ALLOC00311,STU0935,SC001380,JEE_Main,2024,State Engineering College 76,State,Electronics,EWS,Andhra Pradesh,3,25000,1
+ALLOC00312,STU0939,SC001385,JEE_Advanced,2022,NIT Trichy,IIT,Electronics,General,Telangana,5,200000,0
+ALLOC00313,STU0942,SC001388,JEE_Advanced,2021,NIT Trichy,IIT,Computer Science,EWS,Karnataka,5,50000,1
+ALLOC00314,STU0944,SC001392,JEE_Advanced,2020,IIT Madras,IIT,Chemical,SC,West Bengal,5,50000,0
+ALLOC00315,STU0944,SC001393,JEE_Advanced,2021,BITS Pilani,IIT,Electrical,SC,West Bengal,1,800000,0
+ALLOC00316,STU0944,SC001394,JEE_Advanced,2022,IIT Indore,IIT,Computer Science,SC,West Bengal,5,150000,1
+ALLOC00317,STU0947,SC001399,JEE_Main,2021,State Engineering College 35,State,Mechanical,General,Karnataka,1,25000,0
+ALLOC00318,STU0951,SC001405,JEE_Advanced,2023,NIT Calicut,IIT,Computer Science,General,Haryana,5,500000,1
+ALLOC00319,STU0955,SC001411,JEE_Advanced,2021,BITS Pilani,IIT,Chemical,ST,Gujarat,4,75000,0
+ALLOC00320,STU0955,SC001412,JEE_Advanced,2022,IIT Roorkee,IIT,Mechanical,ST,Gujarat,6,25000,1
+ALLOC00321,STU0959,SC001416,JEE_Advanced,2019,NIT Calicut,IIT,Chemical,EWS,Tamil Nadu,1,800000,1
+ALLOC00322,STU0970,SC001431,JEE_Advanced,2023,NIT Warangal,IIT,Engineering Physics,General,Madhya Pradesh,6,200000,1
+ALLOC00323,STU0970,SC001432,JEE_Advanced,2024,IIT Hyderabad,IIT,Mechanical,General,Madhya Pradesh,6,75000,1
+ALLOC00324,STU0971,SC001433,JEE_Advanced,2019,NIT Surathkal,IIT,Engineering Physics,ST,Andhra Pradesh,6,200000,1
+ALLOC00325,STU0971,SC001434,JEE_Advanced,2020,BITS Pilani,IIT,Computer Science,ST,Andhra Pradesh,6,150000,1
+ALLOC00326,STU0982,SC001446,JEE_Advanced,2024,BITS Pilani,IIT,Civil,ST,Maharashtra,1,50000,1
+ALLOC00327,STU0985,SC001452,JEE_Advanced,2022,BITS Pilani,IIT,Computer Science,General,Andhra Pradesh,2,500000,0
+ALLOC00328,STU0985,SC001453,JEE_Advanced,2023,NIT Surathkal,IIT,Civil,General,Andhra Pradesh,3,150000,1
+ALLOC00329,STU0991,SC001463,NEET,2020,Private Medical College 44,Private,MBBS,ST,Tamil Nadu,2,200000,0
+ALLOC00330,STU0991,SC001464,NEET,2021,Private Medical College 37,Private,BDS,ST,Tamil Nadu,4,800000,0
+ALLOC00331,STU0995,SC001471,JEE_Advanced,2020,IIT Hyderabad,IIT,Mechanical,General,Delhi,4,25000,1
+ALLOC00332,STU0999,SC001477,NEET,2019,AIIMS Jodhpur,Government,BDS,ST,Delhi,2,150000,1
+ALLOC00333,STU1003,SC001482,JEE_Advanced,2022,NIT Calicut,IIT,Computer Science,General,Andhra Pradesh,4,100000,0
+ALLOC00334,STU1008,SC001490,NEET,2022,Maulana Azad Medical College,Government,MBBS,EWS,Andhra Pradesh,4,75000,0
+ALLOC00335,STU1009,SC001491,JEE_Main,2023,State Engineering College 80,State,Computer Science,ST,Uttar Pradesh,6,25000,0
+ALLOC00336,STU1012,SC001494,JEE_Advanced,2023,NIT Calicut,IIT,Computer Science,General,Delhi,6,800000,1
+ALLOC00337,STU1013,SC001495,JEE_Advanced,2023,NIT Trichy,IIT,Electronics,SC,Andhra Pradesh,3,75000,0
+ALLOC00338,STU1016,SC001500,JEE_Main,2022,State Engineering College 87,State,Computer Science,ST,Gujarat,2,25000,1
+ALLOC00339,STU1016,SC001501,JEE_Main,2023,State Engineering College 100,State,Chemical,ST,Gujarat,4,200000,1
+ALLOC00340,STU1023,SC001512,JEE_Advanced,2023,NIT Warangal,IIT,Computer Science,SC,Madhya Pradesh,4,75000,1
+ALLOC00341,STU1026,SC001516,JEE_Advanced,2023,NIT Calicut,IIT,Computer Science,OBC,Delhi,4,200000,1
+ALLOC00342,STU1026,SC001517,JEE_Advanced,2024,NIT Surathkal,IIT,Computer Science,OBC,Delhi,5,500000,1
+ALLOC00343,STU1041,SC001541,JEE_Advanced,2021,NIT Calicut,IIT,Chemical,ST,Rajasthan,3,25000,1
+ALLOC00344,STU1041,SC001542,JEE_Advanced,2022,IIT BHU,IIT,Computer Science,ST,Rajasthan,5,800000,0
+ALLOC00345,STU1043,SC001544,NEET,2020,Private Medical College 43,Private,MBBS,ST,Uttar Pradesh,5,800000,0
+ALLOC00346,STU1044,SC001546,JEE_Advanced,2023,IIT Guwahati,IIT,Computer Science,OBC,Uttar Pradesh,1,75000,1
+ALLOC00347,STU1044,SC001547,JEE_Advanced,2024,NIT Surathkal,IIT,Computer Science,OBC,Uttar Pradesh,6,150000,1
+ALLOC00348,STU1045,SC001548,JEE_Main,2021,State Engineering College 32,State,Computer Science,SC,Delhi,4,200000,0
+ALLOC00349,STU1050,SC001557,NEET,2021,RNT Medical College,Government,MBBS,ST,Bihar,6,150000,1
+ALLOC00350,STU1056,SC001571,JEE_Main,2023,State Engineering College 59,State,Computer Science,OBC,Uttar Pradesh,1,150000,1
+ALLOC00351,STU1057,SC001572,JEE_Advanced,2022,NIT Trichy,IIT,Computer Science,OBC,Gujarat,6,500000,0
+ALLOC00352,STU1058,SC001573,JEE_Advanced,2022,NIT Warangal,IIT,Electronics,General,Maharashtra,4,200000,0
+ALLOC00353,STU1072,SC001591,JEE_Main,2019,State Engineering College 9,State,Electronics,ST,Gujarat,5,500000,0
+ALLOC00354,STU1073,SC001592,JEE_Main,2022,State Engineering College 26,State,Electronics,SC,Andhra Pradesh,4,200000,1
+ALLOC00355,STU1073,SC001593,JEE_Main,2023,State Engineering College 42,State,Mechanical,SC,Andhra Pradesh,2,75000,0
+ALLOC00356,STU1075,SC001595,JEE_Advanced,2024,NIT Warangal,IIT,Computer Science,General,Haryana,6,75000,1
+ALLOC00357,STU1079,SC001602,JEE_Advanced,2024,NIT Trichy,IIT,Mechanical,General,Delhi,5,800000,1
+ALLOC00358,STU1085,SC001608,NEET,2019,Private Medical College 47,Private,MBBS,ST,Karnataka,5,25000,0
+ALLOC00359,STU1089,SC001616,JEE_Advanced,2020,NIT Calicut,IIT,Electronics,General,Telangana,4,150000,0
+ALLOC00360,STU1091,SC001619,JEE_Main,2024,State Engineering College 49,State,Computer Science,ST,Madhya Pradesh,3,25000,1
+ALLOC00361,STU1093,SC001621,NEET,2023,Christian Medical College Vellore,Government,MBBS,OBC,Delhi,1,150000,0
+ALLOC00362,STU1095,SC001624,JEE_Advanced,2019,NIT Calicut,IIT,Mechanical,General,Gujarat,3,800000,1
+ALLOC00363,STU1102,SC001632,JEE_Advanced,2019,IIT Indore,IIT,Computer Science,SC,Andhra Pradesh,6,150000,1
+ALLOC00364,STU1103,SC001633,NEET,2021,Private Medical College 25,Private,BDS,ST,Tamil Nadu,5,100000,1
+ALLOC00365,STU1105,SC001636,NEET,2021,Private Medical College 6,Private,MBBS,ST,Telangana,6,50000,1
+ALLOC00366,STU1111,SC001645,JEE_Main,2021,State Engineering College 59,State,Electronics,SC,Karnataka,6,200000,0
+ALLOC00367,STU1117,SC001653,NEET,2020,Private Medical College 35,Private,MBBS,ST,Rajasthan,1,500000,1
+ALLOC00368,STU1124,SC001664,JEE_Advanced,2021,IIT Guwahati,IIT,Civil,SC,Rajasthan,6,800000,0
+ALLOC00369,STU1129,SC001671,JEE_Advanced,2020,NIT Trichy,IIT,Chemical,General,Karnataka,2,50000,0
+ALLOC00370,STU1130,SC001672,JEE_Advanced,2023,NIT Calicut,IIT,Computer Science,SC,Uttar Pradesh,3,800000,1
+ALLOC00371,STU1135,SC001681,JEE_Advanced,2021,NIT Trichy,IIT,Computer Science,OBC,West Bengal,6,150000,1
+ALLOC00372,STU1152,SC001709,JEE_Advanced,2023,BITS Pilani,IIT,Electronics,OBC,Delhi,4,500000,1
+ALLOC00373,STU1152,SC001710,JEE_Advanced,2024,IIT Hyderabad,IIT,Mechanical,OBC,Delhi,1,75000,1
+ALLOC00374,STU1155,SC001714,JEE_Main,2023,State Engineering College 67,State,Computer Science,EWS,Uttar Pradesh,1,800000,0
+ALLOC00375,STU1159,SC001719,NEET,2022,AIIMS Jodhpur,Government,BHMS,General,Telangana,1,100000,1
+ALLOC00376,STU1162,SC001722,JEE_Advanced,2021,IIT Indore,IIT,Electrical,OBC,Karnataka,1,75000,0
+ALLOC00377,STU1162,SC001723,JEE_Advanced,2022,NIT Surathkal,IIT,Computer Science,OBC,Karnataka,6,75000,0
+ALLOC00378,STU1163,SC001724,NEET,2020,Private Medical College 12,Private,BAMS,ST,Karnataka,6,25000,0
+ALLOC00379,STU1169,SC001733,JEE_Advanced,2024,NIT Surathkal,IIT,Computer Science,EWS,Delhi,4,50000,0
+ALLOC00380,STU1171,SC001735,JEE_Advanced,2023,NIT Calicut,IIT,Engineering Physics,OBC,Bihar,6,800000,1
+ALLOC00381,STU1180,SC001751,JEE_Advanced,2023,NIT Warangal,IIT,Computer Science,OBC,Maharashtra,3,75000,1
+ALLOC00382,STU1185,SC001760,NEET,2024,Private Medical College 13,Private,MBBS,SC,Madhya Pradesh,6,25000,0
+ALLOC00383,STU1187,SC001762,JEE_Main,2019,State Engineering College 27,State,Computer Science,EWS,Uttar Pradesh,3,25000,0
+ALLOC00384,STU1189,SC001768,JEE_Advanced,2022,BITS Pilani,IIT,Civil,General,Bihar,1,500000,0
+ALLOC00385,STU1189,SC001769,JEE_Advanced,2023,NIT Calicut,IIT,Electronics,General,Bihar,3,150000,0
+ALLOC00386,STU1190,SC001770,JEE_Advanced,2019,NIT Warangal,IIT,Computer Science,General,Bihar,4,25000,0
+ALLOC00387,STU1190,SC001771,JEE_Advanced,2020,NIT Calicut,IIT,Engineering Physics,General,Bihar,2,100000,1
+ALLOC00388,STU1193,SC001774,JEE_Main,2022,State Engineering College 51,State,Computer Science,SC,Delhi,6,500000,0
+ALLOC00389,STU1194,SC001775,JEE_Advanced,2019,BITS Pilani,IIT,Chemical,General,Gujarat,6,800000,0
+ALLOC00390,STU1194,SC001776,JEE_Advanced,2020,NIT Warangal,IIT,Computer Science,General,Gujarat,1,200000,0
+ALLOC00391,STU1198,SC001782,NEET,2020,Private Medical College 18,Private,BDS,ST,Maharashtra,6,100000,1
+ALLOC00392,STU1201,SC001787,JEE_Advanced,2019,NIT Trichy,IIT,Electronics,SC,Karnataka,6,100000,1
+ALLOC00393,STU1206,SC001792,JEE_Advanced,2023,BITS Pilani,IIT,Electronics,General,Gujarat,3,150000,1
+ALLOC00394,STU1214,SC001804,JEE_Advanced,2020,NIT Warangal,IIT,Electronics,ST,Uttar Pradesh,6,75000,0
+ALLOC00395,STU1218,SC001809,JEE_Main,2022,State Engineering College 43,State,Computer Science,EWS,West Bengal,4,75000,0
+ALLOC00396,STU1223,SC001816,NEET,2022,Private Medical College 17,Private,MBBS,ST,Bihar,3,200000,0
+ALLOC00397,STU1223,SC001817,NEET,2023,Private Medical College 3,Private,BAMS,ST,Bihar,1,50000,0
+ALLOC00398,STU1226,SC001821,JEE_Main,2023,State Engineering College 79,State,Computer Science,ST,Andhra Pradesh,3,200000,0
+ALLOC00399,STU1229,SC001826,JEE_Advanced,2023,NIT Calicut,IIT,Electronics,General,Maharashtra,6,75000,0
+ALLOC00400,STU1231,SC001828,JEE_Advanced,2022,IIT Hyderabad,IIT,Computer Science,General,Rajasthan,4,25000,1
+ALLOC00401,STU1234,SC001831,JEE_Advanced,2020,NIT Calicut,IIT,Mechanical,General,Madhya Pradesh,6,100000,0
+ALLOC00402,STU1242,SC001839,JEE_Advanced,2023,NIT Surathkal,IIT,Electronics,ST,Telangana,3,500000,0
+ALLOC00403,STU1242,SC001840,JEE_Advanced,2024,IIT Indore,IIT,Electronics,ST,Telangana,5,50000,0
+ALLOC00404,STU1243,SC001841,JEE_Advanced,2020,BITS Pilani,IIT,Computer Science,EWS,Bihar,2,800000,1
+ALLOC00405,STU1243,SC001842,JEE_Advanced,2021,BITS Pilani,IIT,Civil,EWS,Bihar,5,25000,0
+ALLOC00406,STU1248,SC001847,JEE_Advanced,2023,NIT Surathkal,IIT,Civil,OBC,Tamil Nadu,4,100000,0
+ALLOC00407,STU1256,SC001858,NEET,2022,Lady Hardinge Medical College,Government,MBBS,SC,Andhra Pradesh,5,75000,1
+ALLOC00408,STU1265,SC001867,JEE_Advanced,2019,NIT Calicut,IIT,Computer Science,General,Haryana,6,150000,0
+ALLOC00409,STU1270,SC001872,JEE_Main,2021,State Engineering College 39,State,Computer Science,OBC,Andhra Pradesh,3,25000,0
+ALLOC00410,STU1283,SC001894,JEE_Advanced,2022,NIT Calicut,IIT,Chemical,SC,Haryana,1,200000,1
+ALLOC00411,STU1283,SC001895,JEE_Advanced,2023,NIT Calicut,IIT,Computer Science,SC,Haryana,3,25000,1
+ALLOC00412,STU1284,SC001896,JEE_Advanced,2020,NIT Surathkal,IIT,Electronics,EWS,Haryana,4,800000,0
+ALLOC00413,STU1300,SC001918,NEET,2023,Seth GS Medical College,Government,MBBS,OBC,Telangana,3,75000,0
+ALLOC00414,STU1310,SC001931,JEE_Advanced,2020,NIT Surathkal,IIT,Computer Science,SC,Madhya Pradesh,1,500000,0
+ALLOC00415,STU1317,SC001940,JEE_Main,2021,State Engineering College 89,State,Computer Science,SC,Kerala,1,25000,1
+ALLOC00416,STU1320,SC001945,JEE_Advanced,2021,BITS Pilani,IIT,Electronics,General,Madhya Pradesh,1,100000,1
+ALLOC00417,STU1324,SC001950,JEE_Main,2021,State Engineering College 98,State,Computer Science,ST,Bihar,5,50000,0
+ALLOC00418,STU1324,SC001951,JEE_Main,2022,State Engineering College 39,State,Electrical,ST,Bihar,2,25000,0
+ALLOC00419,STU1325,SC001953,JEE_Advanced,2022,BITS Pilani,IIT,Electronics,SC,Maharashtra,2,75000,0
+ALLOC00420,STU1328,SC001957,JEE_Main,2024,State Engineering College 21,State,Mechanical,SC,Andhra Pradesh,6,50000,1
+ALLOC00421,STU1335,SC001965,JEE_Advanced,2021,NIT Trichy,IIT,Civil,ST,Tamil Nadu,2,150000,1
+ALLOC00422,STU1340,SC001973,JEE_Advanced,2020,NIT Surathkal,IIT,Computer Science,OBC,Rajasthan,3,75000,0
+ALLOC00423,STU1341,SC001974,JEE_Advanced,2020,NIT Surathkal,IIT,Computer Science,SC,Uttar Pradesh,2,100000,0
+ALLOC00424,STU1349,SC001984,JEE_Main,2022,State Engineering College 100,State,Civil,SC,Haryana,1,25000,0
+ALLOC00425,STU1349,SC001985,JEE_Main,2023,State Engineering College 25,State,Computer Science,SC,Haryana,5,75000,0
+ALLOC00426,STU1362,SC002003,JEE_Advanced,2024,IIT Hyderabad,IIT,Mechanical,ST,Tamil Nadu,3,25000,1
+ALLOC00427,STU1372,SC002017,NEET,2019,Private Medical College 37,Private,MBBS,ST,Telangana,2,200000,0
+ALLOC00428,STU1377,SC002026,NEET,2021,AIIMS Mumbai,Government,BDS,SC,Tamil Nadu,4,50000,1
+ALLOC00429,STU1383,SC002034,JEE_Advanced,2022,NIT Calicut,IIT,Computer Science,General,Rajasthan,3,150000,1
+ALLOC00430,STU1383,SC002035,JEE_Advanced,2023,NIT Calicut,IIT,Civil,General,Rajasthan,3,25000,1
+ALLOC00431,STU1393,SC002052,JEE_Advanced,2022,NIT Calicut,IIT,Mechanical,General,Bihar,3,100000,1
+ALLOC00432,STU1396,SC002056,JEE_Advanced,2022,NIT Trichy,IIT,Electrical,OBC,Delhi,1,100000,0
+ALLOC00433,STU1397,SC002057,JEE_Advanced,2023,NIT Calicut,IIT,Computer Science,OBC,Madhya Pradesh,1,500000,0
+ALLOC00434,STU1398,SC002058,JEE_Main,2020,State Engineering College 31,State,Electronics,OBC,Punjab,2,800000,0
+ALLOC00435,STU1401,SC002062,JEE_Main,2019,State Engineering College 16,State,Civil,SC,Punjab,3,500000,1
+ALLOC00436,STU1404,SC002067,JEE_Advanced,2022,NIT Warangal,IIT,Electronics,OBC,Bihar,4,100000,1
+ALLOC00437,STU1404,SC002068,JEE_Advanced,2023,NIT Warangal,IIT,Mechanical,OBC,Bihar,3,200000,1
+ALLOC00438,STU1404,SC002069,JEE_Advanced,2024,NIT Calicut,IIT,Chemical,OBC,Bihar,2,75000,1
+ALLOC00439,STU1409,SC002076,JEE_Advanced,2021,NIT Warangal,IIT,Electrical,General,Maharashtra,2,50000,1
+ALLOC00440,STU1417,SC002086,JEE_Advanced,2023,NIT Calicut,IIT,Computer Science,SC,Andhra Pradesh,2,75000,0
+ALLOC00441,STU1424,SC002097,NEET,2022,Private Medical College 11,Private,BHMS,ST,Punjab,2,100000,0
+ALLOC00442,STU1424,SC002098,NEET,2023,Seth GS Medical College,Government,MBBS,ST,Punjab,3,75000,0
+ALLOC00443,STU1427,SC002103,JEE_Advanced,2024,NIT Warangal,IIT,Computer Science,OBC,Haryana,1,500000,0
+ALLOC00444,STU1430,SC002107,JEE_Advanced,2023,NIT Calicut,IIT,Mechanical,ST,Telangana,5,150000,0
+ALLOC00445,STU1437,SC002116,JEE_Advanced,2020,NIT Trichy,IIT,Engineering Physics,OBC,Madhya Pradesh,3,50000,0
+ALLOC00446,STU1441,SC002123,JEE_Advanced,2020,NIT Surathkal,IIT,Computer Science,SC,Andhra Pradesh,2,75000,0
+ALLOC00447,STU1441,SC002124,JEE_Advanced,2021,NIT Surathkal,IIT,Chemical,SC,Andhra Pradesh,4,800000,0
+ALLOC00448,STU1450,SC002136,NEET,2023,Private Medical College 34,Private,BDS,ST,Gujarat,6,100000,0
+ALLOC00449,STU1456,SC002144,JEE_Advanced,2020,NIT Surathkal,IIT,Computer Science,General,Kerala,4,75000,0
+ALLOC00450,STU1456,SC002145,JEE_Advanced,2021,IIT Guwahati,IIT,Mechanical,General,Kerala,4,150000,0
+ALLOC00451,STU1459,SC002150,JEE_Advanced,2022,NIT Surathkal,IIT,Electrical,OBC,Gujarat,3,100000,0
+ALLOC00452,STU1466,SC002159,JEE_Advanced,2020,BITS Pilani,IIT,Electronics,General,Uttar Pradesh,6,200000,0
+ALLOC00453,STU1466,SC002160,JEE_Advanced,2021,BITS Pilani,IIT,Computer Science,General,Uttar Pradesh,2,25000,1
+ALLOC00454,STU1474,SC002168,JEE_Advanced,2024,NIT Surathkal,IIT,Mechanical,ST,Andhra Pradesh,3,200000,0
+ALLOC00455,STU1477,SC002171,NEET,2023,Private Medical College 33,Private,BDS,ST,Uttar Pradesh,2,200000,1
+ALLOC00456,STU1483,SC002178,JEE_Advanced,2024,NIT Warangal,IIT,Computer Science,General,Gujarat,6,100000,0
+ALLOC00457,STU1484,SC002179,JEE_Advanced,2024,NIT Trichy,IIT,Electronics,General,Haryana,5,500000,0
+ALLOC00458,STU1488,SC002187,NEET,2021,Christian Medical College Vellore,Government,MBBS,SC,Maharashtra,3,150000,1
+ALLOC00459,STU1492,SC002193,JEE_Advanced,2024,NIT Calicut,IIT,Computer Science,EWS,Punjab,6,200000,0
+ALLOC00460,STU1493,SC002194,JEE_Advanced,2023,BITS Pilani,IIT,Computer Science,General,Punjab,5,100000,1
+ALLOC00461,STU1494,SC002196,JEE_Advanced,2020,NIT Calicut,IIT,Chemical,OBC,Gujarat,1,500000,0
+ALLOC00462,STU1494,SC002197,JEE_Advanced,2021,NIT Warangal,IIT,Electronics,OBC,Gujarat,6,25000,0
+ALLOC00463,STU1494,SC002198,JEE_Advanced,2022,NIT Surathkal,IIT,Chemical,OBC,Gujarat,6,200000,1
+ALLOC00464,STU1499,SC002205,JEE_Main,2021,State Engineering College 81,State,Computer Science,SC,Kerala,1,25000,1
+ALLOC00465,STU1499,SC002206,JEE_Main,2022,State Engineering College 46,State,Civil,SC,Kerala,2,150000,0
+ALLOC00466,STU1502,SC002212,JEE_Advanced,2024,NIT Warangal,IIT,Electronics,SC,Kerala,4,800000,1
+ALLOC00467,STU1506,SC002216,JEE_Advanced,2021,BITS Pilani,IIT,Computer Science,General,Tamil Nadu,6,150000,0
+ALLOC00468,STU1511,SC002222,JEE_Advanced,2023,NIT Surathkal,IIT,Mechanical,SC,Andhra Pradesh,3,800000,0
+ALLOC00469,STU1511,SC002223,JEE_Advanced,2024,IIT Guwahati,IIT,Computer Science,SC,Andhra Pradesh,3,75000,1
+ALLOC00470,STU1521,SC002235,NEET,2021,Stanley Medical College Chennai,Government,BAMS,SC,Telangana,6,75000,0
+ALLOC00471,STU1523,SC002239,JEE_Main,2023,NIT Calicut,NIT/BITS,Computer Science,ST,Andhra Pradesh,6,100000,0
+ALLOC00472,STU1523,SC002240,JEE_Main,2024,State Engineering College 53,State,Mechanical,ST,Andhra Pradesh,3,100000,1
+ALLOC00473,STU1526,SC002244,NEET,2022,Grant Medical College,Government,BDS,OBC,Bihar,2,800000,0
+ALLOC00474,STU1528,SC002247,JEE_Advanced,2024,NIT Surathkal,IIT,Computer Science,General,Tamil Nadu,6,150000,0
+ALLOC00475,STU1530,SC002251,JEE_Advanced,2019,NIT Trichy,IIT,Computer Science,General,Gujarat,1,200000,1
+ALLOC00476,STU1535,SC002258,NEET,2020,Lady Hardinge Medical College,Government,MBBS,SC,Karnataka,1,200000,0
+ALLOC00477,STU1541,SC002268,JEE_Main,2024,State Engineering College 94,State,Electrical,SC,Maharashtra,1,75000,0
+ALLOC00478,STU1543,SC002271,NEET,2021,AIIMS Bhopal,Government,MBBS,EWS,Delhi,4,150000,1
+ALLOC00479,STU1554,SC002286,JEE_Advanced,2019,NIT Surathkal,IIT,Electronics,OBC,Madhya Pradesh,4,25000,1
+ALLOC00480,STU1556,SC002289,JEE_Advanced,2023,IIT BHU,IIT,Mechanical,General,Delhi,6,500000,1
+ALLOC00481,STU1557,SC002290,JEE_Advanced,2020,NIT Surathkal,IIT,Computer Science,EWS,Karnataka,4,100000,0
+ALLOC00482,STU1557,SC002291,JEE_Advanced,2021,NIT Calicut,IIT,Engineering Physics,EWS,Karnataka,6,25000,1
+ALLOC00483,STU1558,SC002292,JEE_Advanced,2022,BITS Pilani,IIT,Computer Science,SC,Gujarat,1,50000,0
+ALLOC00484,STU1561,SC002296,JEE_Advanced,2019,NIT Trichy,IIT,Computer Science,ST,Uttar Pradesh,3,25000,1
+ALLOC00485,STU1562,SC002297,JEE_Advanced,2020,NIT Calicut,IIT,Mechanical,General,Uttar Pradesh,3,75000,0
+ALLOC00486,STU1562,SC002298,JEE_Advanced,2021,NIT Trichy,IIT,Civil,General,Uttar Pradesh,4,150000,0
+ALLOC00487,STU1562,SC002299,JEE_Advanced,2022,NIT Trichy,IIT,Computer Science,General,Uttar Pradesh,5,50000,0
+ALLOC00488,STU1568,SC002308,JEE_Advanced,2023,NIT Trichy,IIT,Electronics,General,Bihar,6,100000,0
+ALLOC00489,STU1582,SC002328,JEE_Advanced,2021,NIT Surathkal,IIT,Electrical,General,Bihar,2,25000,1
+ALLOC00490,STU1582,SC002329,JEE_Advanced,2022,BITS Pilani,IIT,Mechanical,General,Bihar,1,500000,1
+ALLOC00491,STU1582,SC002330,JEE_Advanced,2023,NIT Trichy,IIT,Electrical,General,Bihar,1,75000,0
+ALLOC00492,STU1588,SC002336,JEE_Advanced,2023,NIT Trichy,IIT,Electronics,OBC,Uttar Pradesh,6,150000,0
+ALLOC00493,STU1588,SC002337,JEE_Advanced,2024,NIT Trichy,IIT,Computer Science,OBC,Uttar Pradesh,3,200000,0
+ALLOC00494,STU1589,SC002338,JEE_Advanced,2020,NIT Warangal,IIT,Computer Science,General,Punjab,6,800000,1
+ALLOC00495,STU1589,SC002339,JEE_Advanced,2021,NIT Trichy,IIT,Electronics,General,Punjab,1,500000,1
+ALLOC00496,STU1592,SC002343,JEE_Advanced,2024,NIT Surathkal,IIT,Mechanical,General,Kerala,3,50000,1
+ALLOC00497,STU1598,SC002351,NEET,2022,Christian Medical College Vellore,Government,MBBS,SC,West Bengal,1,200000,1
+ALLOC00498,STU1602,SC002358,JEE_Main,2024,State Engineering College 3,State,Mechanical,ST,Uttar Pradesh,1,150000,0
+ALLOC00499,STU1605,SC002365,JEE_Advanced,2024,NIT Calicut,IIT,Electronics,General,Bihar,6,75000,0
+ALLOC00500,STU1606,SC002366,JEE_Advanced,2021,NIT Surathkal,IIT,Civil,SC,Andhra Pradesh,5,500000,0
+ALLOC00501,STU1606,SC002367,JEE_Advanced,2022,IIT Roorkee,IIT,Engineering Physics,SC,Andhra Pradesh,1,50000,0
+ALLOC00502,STU1610,SC002371,JEE_Advanced,2021,NIT Calicut,IIT,Computer Science,General,Telangana,6,800000,0
+ALLOC00503,STU1615,SC002379,JEE_Advanced,2024,NIT Surathkal,IIT,Computer Science,ST,Haryana,3,100000,1
+ALLOC00504,STU1620,SC002387,JEE_Advanced,2020,IIT Roorkee,IIT,Computer Science,General,Maharashtra,1,500000,1
+ALLOC00505,STU1620,SC002388,JEE_Advanced,2021,IIT Roorkee,IIT,Mechanical,General,Maharashtra,6,800000,0
+ALLOC00506,STU1621,SC002389,JEE_Advanced,2023,NIT Surathkal,IIT,Computer Science,OBC,Delhi,1,25000,1
+ALLOC00507,STU1621,SC002390,JEE_Advanced,2024,NIT Warangal,IIT,Electronics,OBC,Delhi,1,75000,0
+ALLOC00508,STU1629,SC002399,JEE_Advanced,2021,NIT Trichy,IIT,Electronics,General,Telangana,3,25000,1
+ALLOC00509,STU1630,SC002401,JEE_Advanced,2022,NIT Surathkal,IIT,Chemical,General,Maharashtra,6,75000,1
+ALLOC00510,STU1630,SC002402,JEE_Advanced,2023,NIT Trichy,IIT,Electronics,General,Maharashtra,4,25000,1
+ALLOC00511,STU1632,SC002404,JEE_Main,2021,State Engineering College 87,State,Mechanical,ST,West Bengal,3,100000,0
+ALLOC00512,STU1644,SC002424,JEE_Main,2020,State Engineering College 53,State,Computer Science,SC,Andhra Pradesh,6,25000,0
+ALLOC00513,STU1647,SC002428,JEE_Advanced,2019,NIT Trichy,IIT,Chemical,SC,Telangana,5,50000,1
+ALLOC00514,STU1647,SC002429,JEE_Advanced,2020,NIT Trichy,IIT,Computer Science,SC,Telangana,5,50000,0
+ALLOC00515,STU1649,SC002431,JEE_Advanced,2023,BITS Pilani,IIT,Electronics,OBC,Rajasthan,6,50000,0
+ALLOC00516,STU1649,SC002432,JEE_Advanced,2024,NIT Warangal,IIT,Electronics,OBC,Rajasthan,4,150000,0
+ALLOC00517,STU1659,SC002443,NEET,2019,Stanley Medical College Chennai,Government,BDS,ST,Delhi,3,75000,1
+ALLOC00518,STU1667,SC002457,NEET,2022,Private Medical College 17,Private,BDS,ST,Kerala,3,200000,0
+ALLOC00519,STU1667,SC002458,NEET,2023,AIIMS Mumbai,Government,MBBS,ST,Kerala,3,75000,1
+ALLOC00520,STU1669,SC002460,JEE_Main,2023,State Engineering College 32,State,Electronics,ST,Andhra Pradesh,6,500000,1
+ALLOC00521,STU1671,SC002462,JEE_Advanced,2022,NIT Calicut,IIT,Electrical,SC,Gujarat,5,50000,0
+ALLOC00522,STU1671,SC002463,JEE_Advanced,2023,NIT Trichy,IIT,Computer Science,SC,Gujarat,2,75000,1
+ALLOC00523,STU1674,SC002468,JEE_Main,2020,State Engineering College 19,State,Chemical,OBC,Tamil Nadu,2,25000,1
+ALLOC00524,STU1678,SC002474,JEE_Advanced,2021,NIT Calicut,IIT,Electronics,OBC,Andhra Pradesh,5,100000,1
+ALLOC00525,STU1680,SC002476,JEE_Advanced,2022,IIT BHU,IIT,Electronics,SC,Rajasthan,1,25000,1
+ALLOC00526,STU1685,SC002482,JEE_Advanced,2022,NIT Trichy,IIT,Electronics,OBC,West Bengal,2,150000,0
+ALLOC00527,STU1688,SC002487,JEE_Main,2020,State Engineering College 65,State,Mechanical,OBC,Telangana,2,200000,0
+ALLOC00528,STU1688,SC002488,JEE_Main,2021,State Engineering College 92,State,Mechanical,OBC,Telangana,2,100000,0
+ALLOC00529,STU1690,SC002490,JEE_Main,2022,State Engineering College 46,State,Electronics,ST,Punjab,2,25000,0
+ALLOC00530,STU1690,SC002492,JEE_Main,2024,State Engineering College 86,State,Computer Science,ST,Punjab,4,500000,0
+ALLOC00531,STU1693,SC002495,JEE_Main,2020,State Engineering College 91,State,Electronics,ST,Kerala,2,25000,0
+ALLOC00532,STU1693,SC002496,JEE_Main,2021,State Engineering College 58,State,Chemical,ST,Kerala,2,200000,0
+ALLOC00533,STU1696,SC002500,JEE_Advanced,2023,NIT Warangal,IIT,Electronics,General,Uttar Pradesh,4,25000,1
+ALLOC00534,STU1696,SC002501,JEE_Advanced,2024,BITS Pilani,IIT,Electronics,General,Uttar Pradesh,1,50000,0
+ALLOC00535,STU1700,SC002509,JEE_Advanced,2019,BITS Pilani,IIT,Computer Science,OBC,West Bengal,6,100000,0
+ALLOC00536,STU1700,SC002510,JEE_Advanced,2020,BITS Pilani,IIT,Computer Science,OBC,West Bengal,6,800000,1
+ALLOC00537,STU1702,SC002514,JEE_Main,2023,State Engineering College 62,State,Computer Science,ST,Gujarat,4,25000,1
+ALLOC00538,STU1705,SC002517,JEE_Main,2021,State Engineering College 30,State,Chemical,SC,Maharashtra,2,100000,1
+ALLOC00539,STU1710,SC002524,NEET,2021,Private Medical College 3,Private,MBBS,SC,Gujarat,6,500000,1
+ALLOC00540,STU1713,SC002527,JEE_Main,2024,State Engineering College 55,State,Computer Science,SC,West Bengal,6,200000,1
+ALLOC00541,STU1721,SC002540,JEE_Advanced,2021,IIT Roorkee,IIT,Electronics,OBC,Karnataka,1,25000,1
+ALLOC00542,STU1721,SC002541,JEE_Advanced,2022,NIT Trichy,IIT,Mechanical,OBC,Karnataka,1,100000,0
+ALLOC00543,STU1723,SC002544,JEE_Advanced,2023,NIT Calicut,IIT,Mechanical,EWS,Haryana,2,200000,0
+ALLOC00544,STU1723,SC002545,JEE_Advanced,2024,BITS Pilani,IIT,Civil,EWS,Haryana,1,200000,1
+ALLOC00545,STU1726,SC002549,JEE_Advanced,2023,NIT Calicut,IIT,Electrical,EWS,Rajasthan,3,50000,1
+ALLOC00546,STU1726,SC002550,JEE_Advanced,2024,NIT Trichy,IIT,Chemical,EWS,Rajasthan,3,100000,1
+ALLOC00547,STU1729,SC002556,JEE_Advanced,2024,NIT Trichy,IIT,Electronics,General,Uttar Pradesh,3,25000,0
+ALLOC00548,STU1735,SC002565,JEE_Main,2024,State Engineering College 77,State,Mechanical,OBC,Rajasthan,5,25000,1
+ALLOC00549,STU1743,SC002577,JEE_Advanced,2022,NIT Calicut,IIT,Computer Science,OBC,Andhra Pradesh,1,50000,1
+ALLOC00550,STU1749,SC002584,NEET,2020,Christian Medical College Vellore,Government,BHMS,OBC,Uttar Pradesh,2,500000,1
+ALLOC00551,STU1766,SC002608,JEE_Advanced,2024,BITS Pilani,IIT,Computer Science,General,Bihar,1,100000,0
+ALLOC00552,STU1775,SC002620,JEE_Advanced,2023,NIT Trichy,IIT,Electronics,OBC,Telangana,3,50000,0
+ALLOC00553,STU1777,SC002624,JEE_Advanced,2023,NIT Calicut,IIT,Electronics,ST,Rajasthan,3,200000,0
+ALLOC00554,STU1784,SC002637,JEE_Advanced,2023,NIT Trichy,IIT,Computer Science,General,Andhra Pradesh,4,200000,0
+ALLOC00555,STU1784,SC002638,JEE_Advanced,2024,IIT Roorkee,IIT,Computer Science,General,Andhra Pradesh,4,200000,0
+ALLOC00556,STU1785,SC002639,JEE_Advanced,2019,NIT Warangal,IIT,Mechanical,SC,Andhra Pradesh,1,100000,1
+ALLOC00557,STU1785,SC002640,JEE_Advanced,2020,IIT Roorkee,IIT,Electrical,SC,Andhra Pradesh,5,25000,0
+ALLOC00558,STU1787,SC002643,JEE_Advanced,2021,IIT BHU,IIT,Electronics,OBC,Andhra Pradesh,5,500000,1
+ALLOC00559,STU1789,SC002645,JEE_Main,2019,State Engineering College 47,State,Chemical,ST,Delhi,4,200000,0
+ALLOC00560,STU1792,SC002651,JEE_Advanced,2021,NIT Surathkal,IIT,Electrical,General,Andhra Pradesh,3,100000,1
+ALLOC00561,STU1792,SC002652,JEE_Advanced,2022,NIT Calicut,IIT,Computer Science,General,Andhra Pradesh,5,75000,1
+ALLOC00562,STU1794,SC002654,JEE_Advanced,2022,NIT Trichy,IIT,Electronics,ST,Tamil Nadu,2,25000,1
+ALLOC00563,STU1799,SC002662,NEET,2023,Christian Medical College Vellore,Government,MBBS,SC,Madhya Pradesh,6,25000,0
+ALLOC00564,STU1802,SC002666,JEE_Main,2019,State Engineering College 64,State,Electronics,SC,Bihar,1,50000,0
+ALLOC00565,STU1804,SC002668,JEE_Main,2022,State Engineering College 32,State,Mechanical,ST,Bihar,1,75000,0
+ALLOC00566,STU1805,SC002670,JEE_Main,2022,State Engineering College 33,State,Electrical,ST,Maharashtra,4,25000,0
+ALLOC00567,STU1807,SC002672,JEE_Advanced,2022,BITS Pilani,IIT,Electronics,EWS,Kerala,4,200000,0
+ALLOC00568,STU1807,SC002673,JEE_Advanced,2023,NIT Calicut,IIT,Electronics,EWS,Kerala,5,25000,1
+ALLOC00569,STU1808,SC002675,NEET,2020,Private Medical College 26,Private,MBBS,ST,Bihar,3,25000,1
+ALLOC00570,STU1809,SC002676,JEE_Advanced,2021,NIT Warangal,IIT,Civil,EWS,Punjab,3,500000,0
+ALLOC00571,STU1810,SC002677,JEE_Advanced,2022,NIT Calicut,IIT,Electrical,General,Gujarat,2,75000,0
+ALLOC00572,STU1810,SC002678,JEE_Advanced,2023,IIT BHU,IIT,Mechanical,General,Gujarat,4,75000,1
+ALLOC00573,STU1816,SC002687,JEE_Main,2020,State Engineering College 14,State,Computer Science,SC,Tamil Nadu,3,25000,0
+ALLOC00574,STU1817,SC002688,JEE_Advanced,2019,NIT Calicut,IIT,Computer Science,General,Maharashtra,2,150000,1
+ALLOC00575,STU1819,SC002690,JEE_Advanced,2020,NIT Surathkal,IIT,Civil,OBC,Uttar Pradesh,5,75000,0
+ALLOC00576,STU1820,SC002691,JEE_Main,2022,State Engineering College 91,State,Electronics,SC,Rajasthan,3,500000,1
+ALLOC00577,STU1831,SC002712,JEE_Main,2021,NIT Surathkal,NIT/BITS,Chemical,General,Gujarat,5,100000,0
+ALLOC00578,STU1833,SC002715,JEE_Advanced,2020,IIT Indore,IIT,Electronics,General,Punjab,3,200000,0
+ALLOC00579,STU1835,SC002717,JEE_Advanced,2020,BITS Pilani,IIT,Engineering Physics,General,Delhi,5,25000,0
+ALLOC00580,STU1837,SC002719,JEE_Advanced,2022,NIT Warangal,IIT,Electronics,ST,Kerala,5,800000,1
+ALLOC00581,STU1837,SC002720,JEE_Advanced,2023,IIT Roorkee,IIT,Civil,ST,Kerala,3,150000,1
+ALLOC00582,STU1845,SC002729,JEE_Advanced,2020,IIT Guwahati,IIT,Civil,EWS,Andhra Pradesh,2,800000,0
+ALLOC00583,STU1845,SC002730,JEE_Advanced,2021,IIT BHU,IIT,Civil,EWS,Andhra Pradesh,6,25000,0
+ALLOC00584,STU1848,SC002734,JEE_Advanced,2019,BITS Pilani,IIT,Computer Science,EWS,Maharashtra,3,100000,1
+ALLOC00585,STU1851,SC002738,JEE_Advanced,2023,BITS Pilani,IIT,Computer Science,General,Bihar,4,100000,0
+ALLOC00586,STU1855,SC002744,JEE_Advanced,2023,IIT Indore,IIT,Civil,SC,Madhya Pradesh,6,150000,0
+ALLOC00587,STU1861,SC002752,JEE_Advanced,2023,BITS Pilani,IIT,Computer Science,General,Karnataka,2,150000,0
+ALLOC00588,STU1862,SC002753,JEE_Advanced,2022,NIT Calicut,IIT,Electronics,OBC,Punjab,3,75000,0
+ALLOC00589,STU1866,SC002757,JEE_Main,2024,State Engineering College 38,State,Electronics,ST,Telangana,6,50000,1
+ALLOC00590,STU1869,SC002761,JEE_Advanced,2020,NIT Trichy,IIT,Civil,OBC,Delhi,2,50000,1
+ALLOC00591,STU1869,SC002762,JEE_Advanced,2021,NIT Calicut,IIT,Electronics,OBC,Delhi,1,500000,0
+ALLOC00592,STU1872,SC002765,JEE_Advanced,2019,NIT Trichy,IIT,Computer Science,General,Haryana,4,200000,1
+ALLOC00593,STU1885,SC002779,JEE_Main,2023,State Engineering College 65,State,Mechanical,ST,Andhra Pradesh,6,150000,0
+ALLOC00594,STU1887,SC002781,JEE_Advanced,2020,IIT Hyderabad,IIT,Chemical,OBC,Andhra Pradesh,3,75000,0
+ALLOC00595,STU1889,SC002783,JEE_Advanced,2022,BITS Pilani,IIT,Chemical,ST,West Bengal,3,25000,1
+ALLOC00596,STU1896,SC002792,JEE_Advanced,2024,NIT Surathkal,IIT,Mechanical,OBC,Karnataka,1,100000,1
+ALLOC00597,STU1897,SC002793,NEET,2023,Private Medical College 13,Private,MBBS,ST,Telangana,2,150000,1
+ALLOC00598,STU1897,SC002794,NEET,2024,AIIMS Jodhpur,Government,BDS,ST,Telangana,1,50000,1
+ALLOC00599,STU1903,SC002801,JEE_Advanced,2022,NIT Surathkal,IIT,Mechanical,General,Andhra Pradesh,4,25000,0
+ALLOC00600,STU1903,SC002802,JEE_Advanced,2023,BITS Pilani,IIT,Civil,General,Andhra Pradesh,3,100000,0
+ALLOC00601,STU1915,SC002814,JEE_Advanced,2023,BITS Pilani,IIT,Civil,SC,Delhi,2,50000,1
+ALLOC00602,STU1917,SC002816,JEE_Advanced,2022,NIT Warangal,IIT,Computer Science,SC,Tamil Nadu,1,800000,0
+ALLOC00603,STU1917,SC002817,JEE_Advanced,2023,BITS Pilani,IIT,Computer Science,SC,Tamil Nadu,3,800000,1
+ALLOC00604,STU1919,SC002819,NEET,2019,Private Medical College 2,Private,MBBS,ST,West Bengal,1,100000,0
+ALLOC00605,STU1923,SC002823,JEE_Advanced,2020,NIT Surathkal,IIT,Chemical,EWS,Gujarat,1,75000,0
+ALLOC00606,STU1923,SC002824,JEE_Advanced,2021,BITS Pilani,IIT,Engineering Physics,EWS,Gujarat,6,150000,1
+ALLOC00607,STU1926,SC002830,JEE_Advanced,2023,NIT Surathkal,IIT,Civil,EWS,Madhya Pradesh,5,100000,0
+ALLOC00608,STU1927,SC002831,NEET,2020,Private Medical College 50,Private,MBBS,ST,West Bengal,5,50000,1
+ALLOC00609,STU1930,SC002838,JEE_Advanced,2023,NIT Calicut,IIT,Civil,SC,Madhya Pradesh,6,150000,0
+ALLOC00610,STU1935,SC002846,JEE_Advanced,2021,NIT Surathkal,IIT,Computer Science,OBC,Delhi,3,100000,0
+ALLOC00611,STU1935,SC002847,JEE_Advanced,2022,NIT Trichy,IIT,Chemical,OBC,Delhi,5,200000,0
+ALLOC00612,STU1939,SC002851,NEET,2019,Grant Medical College,Government,MBBS,ST,West Bengal,4,800000,1
+ALLOC00613,STU1942,SC002854,JEE_Main,2019,State Engineering College 43,State,Computer Science,SC,Telangana,1,200000,0
+ALLOC00614,STU1943,SC002855,NEET,2022,Private Medical College 48,Private,MBBS,ST,West Bengal,6,500000,0
+ALLOC00615,STU1946,SC002861,JEE_Main,2022,State Engineering College 84,State,Computer Science,ST,Andhra Pradesh,4,100000,0
+ALLOC00616,STU1948,SC002864,JEE_Advanced,2021,NIT Calicut,IIT,Computer Science,EWS,Uttar Pradesh,2,150000,1
+ALLOC00617,STU1955,SC002871,NEET,2021,KMC Manipal,Government,MBBS,ST,Maharashtra,3,50000,1
+ALLOC00618,STU1961,SC002881,JEE_Advanced,2022,NIT Warangal,IIT,Computer Science,OBC,Rajasthan,3,500000,1
+ALLOC00619,STU1962,SC002882,NEET,2019,Grant Medical College,Government,BDS,SC,Andhra Pradesh,5,75000,1
+ALLOC00620,STU1967,SC002887,NEET,2020,Private Medical College 42,Private,MBBS,SC,Uttar Pradesh,3,200000,0
+ALLOC00621,STU1979,SC002905,JEE_Advanced,2021,NIT Calicut,IIT,Electronics,General,Rajasthan,6,800000,1
+ALLOC00622,STU1984,SC002913,JEE_Main,2023,State Engineering College 96,State,Electronics,SC,Rajasthan,2,25000,1
+ALLOC00623,STU1987,SC002917,JEE_Advanced,2020,NIT Trichy,IIT,Computer Science,SC,Maharashtra,4,25000,0
+ALLOC00624,STU1997,SC002932,JEE_Main,2021,State Engineering College 64,State,Mechanical,SC,Bihar,1,500000,1
+ALLOC00625,STU2000,SC002936,NEET,2019,Private Medical College 2,Private,BHMS,SC,Karnataka,1,25000,0
